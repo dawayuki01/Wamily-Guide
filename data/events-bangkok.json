@@ -1,47 +1,47 @@
 {
   "items": [
     {
-      "title": "ロイクラットン祭（Loy Krathong Festival）",
-      "description": "水に灯籠を流す伝統的なタイの祭り。家族で一緒にクラットンを飾り流す体験ができ、夜空の灯籠が幻想的。子どもたちにタイ文化を教える最高の機会です。",
-      "date": "11月中旬（満月の日。2026年は11月13日）",
-      "place": "バンコク中心部の川沿い（チャオプラヤ川沿いの複数会場）",
+      "title": "ロイクラトン祭り（灯篭流し祭り）",
+      "description": "タイの伝統的な灯篭流しの祭り。チャオプラヤー川沿いで家族で楽しめます。11月の満月の夜に開催され、子どもたちも灯篭を流す体験ができます。",
+      "date": "11月中旬（満月の日）",
+      "place": "チャオプラヤー川沿い全域、特にルンピニー公園、ワット・ポー周辺",
       "link": "https://www.tatnews.org/",
       "free": true
     },
     {
-      "title": "バンコク国際児童映画祭（Bangkok International Film Festival for Children）",
-      "description": "子ども向けの映画やアニメを上映する国際映画祭。家族で楽しめる作品が多数。タイの映画館で安心して子どもと映画体験ができます。",
-      "date": "11月上旬〜中旬",
-      "place": "バンコク市内の複数映画館",
-      "link": "",
+      "title": "サイアム・パラゴン水族館の季節プログラム",
+      "description": "東南アジア最大級の水族館で、乳幼児向けの触れ合いコーナーや、小学生向けの海洋生物学習プログラムを開催。11月は涼しく快適な季節です。",
+      "date": "11月通年",
+      "place": "Siam Square, Pathumwan, Bangkok 10330（BTS Siam駅直結）",
+      "link": "https://www.siamparagon.co.th/en",
       "free": false
     },
     {
-      "title": "ドゥシット動物園の秋シーズンプログラム（Dusit Zoo）",
-      "description": "バンコク最古の動物園。11月は涼しい気候で動物観察に最適。動物の餌やりやガイドツアーなど子ども向けプログラムが充実。広い園内で家族で丸一日楽しめます。",
-      "date": "11月全期間",
-      "place": "Rama V Rd, Dusit, Bangkok 10300",
-      "link": "https://www.dusitzoo.org/",
-      "free": false
-    },
-    {
-      "title": "チャトゥチャック・ウィークエンド・マーケット（Chatuchak Weekend Market）",
-      "description": "世界最大級の週末市場。土日に営業し、子ども向けおもちゃ、衣類、フードコートが充実。迷路のような楽しさで子どもたちも探検気分で楽しめます。",
-      "date": "11月全期間（土日開催）",
-      "place": "Chatuchak Park, Kamphaeng Phet Rd, Bangkok 10900",
+      "title": "チャトゥチャック・ウィークエンド・マーケット",
+      "description": "世界最大級の週末マーケット。子ども向けおもちゃ、衣類、食べ物が豊富。朝方は比較的空いており、子連れで歩きやすい時間帯です。",
+      "date": "11月毎週土日",
+      "place": "Chatuchak Park, Kamphaeng Phet 2 Rd, Bangkok 10900",
       "link": "https://www.chatuchakmarket.org/",
       "free": true
     },
     {
-      "title": "ルンピニー公園でのセーリング体験（Lumphini Park Sailing）",
-      "description": "バンコク市街地のラムプー湖でのセーリング教室。11月は天候が安定し快適。子ども向けの安全なカリキュラムで、屋外での新しい体験ができます。",
-      "date": "11月全期間（予約制）",
-      "place": "Rama IV Rd, Lumphini, Pathum Wan, Bangkok 10330",
-      "link": "https://www.lumphinipark.info/",
+      "title": "ドゥシット動物園",
+      "description": "バンコク最古の動物園で、象との餌やりやジャングル列車乗車など子ども向けアクティビティが充実。11月は涼しく歩きやすい季節です。",
+      "date": "11月通年",
+      "place": "Rama V Road, Dusit, Bangkok 10300",
+      "link": "https://www.dusitzoo.org/",
       "free": false
+    },
+    {
+      "title": "ベンジャロン・マーケット（Benjakitti Market Evening Bazaar）",
+      "description": "地元家族向けのナイトマーケット。タイ料理や子ども向けスナック、工芸品が揃います。夕方から夜間営業で、涼しい時間帯に家族で散策できます。",
+      "date": "11月通年（木〜日夜間営業）",
+      "place": "Benjakitti Park, Sukhumvit Rd, Bangkok 10110",
+      "link": "",
+      "free": true
     }
   ],
   "source": "Claude AI 生成",
   "sourceUrl": "",
-  "updatedAt": "2026-11-26T05:38:21.700Z"
+  "updatedAt": "2026-11-30T04:41:27.642Z"
 }

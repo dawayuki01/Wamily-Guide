@@ -2,46 +2,46 @@
   "items": [
     {
       "title": "クリスマスマーケット（シャンゼリゼ）",
-      "description": "11月下旬から始まるパリの冬の風物詩。シャンゼリゼ大通りにクリスマスデコレーション、メリーゴーランド、子ども向けショップが立ち並びます。家族連れに大人気。",
-      "date": "11月下旬〜12月",
-      "place": "シャンゼリゼ大通り（Avenue des Champs-Élysées）、パリ8区",
-      "link": "https://www.paris-tourisme.com/",
-      "free": false
-    },
-    {
-      "title": "オートンヌ・パリ（Automne à Paris）秋の公園散策",
-      "description": "11月のパリは秋の紅葉が美しい季節。ルクセンブルク公園やヴィンセンヌの森で、色づいた落ち葉の中での散策が無料で楽しめます。子どもも自然を満喫できます。",
-      "date": "11月全期間",
-      "place": "ルクセンブルク公園（Jardin du Luxembourg）、パリ6区",
-      "link": "https://www.paris-tourisme.com/",
+      "description": "11月下旬から始まるパリのクリスマスシーズン。シャンゼリゼ大通りにはイルミネーションと屋台が登場。子ども向けのお菓子やホットチョコレートが楽しめます。",
+      "date": "11月下旬～12月",
+      "place": "Avenue des Champs-Élysées, 75008 Paris",
+      "link": "https://www.paris-tourism.com",
       "free": true
     },
     {
-      "title": "ノエル・オ・トゥイルリ（Noël aux Tuileries）",
-      "description": "11月下旬から1月初旬にかけてチュイルリー庭園で開催。メリーゴーランド、スケートリンク、子ども向けショーなど家族で楽しめるイベントが充実。",
-      "date": "11月下旬〜12月",
-      "place": "チュイルリー庭園（Jardin des Tuileries）、パリ1区",
-      "link": "https://www.paris-tourisme.com/",
+      "title": "ルーヴル美術館の子ども向けアトリエ",
+      "description": "パリの主要美術館で開催される家族向けワークショップ。11月の特別プログラムで、子どもたちが美術作品にインスパイアされた創作活動に参加できます。",
+      "date": "11月（週末・祝日）",
+      "place": "Rue de Rivoli, 75004 Paris",
+      "link": "https://www.louvre.fr",
       "free": false
     },
     {
-      "title": "ミュゼ・グレヴァン（蝋人形館）特別ファミリープログラム",
-      "description": "11月は秋休み期間（フランスの学校休業）に合わせた子ども向けワークショップや特別展示が開催される。150年以上の歴史を持つ有名蝋人形館。",
-      "date": "11月全期間（特に休業期間）",
-      "place": "10 Boulevard Montmartre, 75009 Paris",
-      "link": "https://www.museegrevin.com/",
+      "title": "ブローニュの森での秋の散策",
+      "description": "パリ近郊の広大な森。11月は落ち葉が美しく、子どもたちが走り回ったり自然観察ができます。遊具エリアもあり、家族連れに最適です。",
+      "date": "11月全般",
+      "place": "Bois de Boulogne, 75016 Paris",
+      "link": "https://www.paris.fr",
+      "free": true
+    },
+    {
+      "title": "シテ科学館（Cité des Sciences）の特別展示",
+      "description": "子ども科学館で開催される季節の体験型展示。11月は親子で楽しめるインタラクティブなワークショップやプラネタリウムが充実しています。",
+      "date": "11月全般",
+      "place": "30 Avenue Corentin Cariou, 75019 Paris",
+      "link": "https://www.cite-sciences.fr",
       "free": false
     },
     {
-      "title": "サン＝マルタン運河でのボート散策",
-      "description": "11月の穏やかな天気の中、子ども向けボートツアーで運河を散策。歴史的な橋や沿岸の風景が見られます。屋外で季節を感じられるアクティビティ。",
-      "date": "11月全期間（天気による）",
-      "place": "Canal Saint-Martin, パリ10区",
-      "link": "https://www.paris-tourisme.com/",
-      "free": false
+      "title": "パリのイルミネーション点灯式",
+      "description": "11月下旬にパリの主要エリア（シャンゼリゼ、オペラ座周辺）でクリスマスイルミネーションが点灯。夜間の屋外散策で幻想的な景観を楽しめます。",
+      "date": "11月下旬",
+      "place": "Champs-Élysées and Opera Garnier area, 75008/75009 Paris",
+      "link": "https://www.paris-tourism.com",
+      "free": true
     }
   ],
   "source": "Claude AI 生成",
   "sourceUrl": "",
-  "updatedAt": "2026-11-26T05:37:52.613Z"
+  "updatedAt": "2026-11-30T04:40:58.986Z"
 }

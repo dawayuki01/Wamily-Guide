@@ -1,47 +1,47 @@
 {
   "items": [
     {
-      "title": "ホノルル・マラソン",
-      "description": "毎年11月第2日曜日に開催される国際マラソン。家族向けの2km・5kmの部門もあり、子どもも参加可能。沿道での応援も楽しめます。",
-      "date": "11月中旬",
-      "place": "ホノルル市内（スタート：キャピタル区間）",
+      "title": "Honolulu Zoo Free Admission Day",
+      "description": "ホノルル動物園の入園料が無料になる特別な日。11月には数回の無料日があり、子どもたちが動物たちとふれあえます。園内はハワイの動物や世界の生き物が展示されています。",
+      "date": "11月中旬（毎月特定日）",
+      "place": "ホノルル動物園（Honolulu Zoo）、ワイキキ",
+      "link": "https://www.honoluluzoo.org/",
+      "free": true
+    },
+    {
+      "title": "Makiki Valley Trail ハイキング",
+      "description": "オアフ島中心部の渓谷を歩くファミリー向けハイキング。往復約2時間で初心者向け。熱帯雨林の景色、滝、溪流が楽しめます。朝早くがおすすめ。野外活動で自然を満喫できます。",
+      "date": "11月下旬（通年可能）",
+      "place": "マキキ渓谷トレイル（Makiki Valley Trail）、ホノルル",
+      "link": "https://dlnr.hawaii.gov/dofaw/",
+      "free": true
+    },
+    {
+      "title": "Honolulu International Film Festival Kids Programs",
+      "description": "子ども向けの短編映画や教育的なコンテンツが楽しめるプログラム。ファミリー向けの映画上映会が開催され、娯楽と学習が融合します。",
+      "date": "11月上旬〜中旬",
+      "place": "ホノルル市内各所（映画館・文化施設）",
+      "link": "https://www.hiff.org/",
+      "free": false
+    },
+    {
+      "title": "Honolulu Marathon Expo & Family Fun Zone",
+      "description": "マラソン大会の前夜祭イベント。家族向けのエキスポで、ハワイの文化体験ブース、子ども向けアクティビティ、地元の食べ物などが楽しめます。多くの無料コーナーあり。",
+      "date": "11月下旬",
+      "place": "ホノルル（イベント会場はワイキキ周辺）",
       "link": "https://www.honolulumarathon.org/",
       "free": false
     },
     {
-      "title": "マカプウ・ルックアウト・トレイル ハイキング＆鯨スポッティング",
-      "description": "11月は野生クジラ（ホエールウォッチング）が戻る季節。初心者向けハイキングコースで、家族で気軽に自然観察。子連れに最適な屋外アクティビティです。",
-      "date": "11月全期間",
-      "place": "オアフ島東部、マカプウ（Makapu'u Lookout Trail）",
-      "link": "https://hawaiitourism.org/",
-      "free": true
-    },
-    {
-      "title": "ホノルル・ハーバーサイド・クリスマス・パレード",
-      "description": "11月下旬から12月初旬にかけてのクリスマスシーズンの幕開けパレード。子ども向けアトラクションも多く、家族で楽しめるイベント。",
-      "date": "11月下旬〜12月初旬",
-      "place": "アラモアナセンター周辺（ホノルル）",
-      "link": "https://www.alamoanacenter.com/",
-      "free": true
-    },
-    {
-      "title": "ビショップ・ミュージアム「キッズ・スペース」プログラム",
-      "description": "ハワイ文化や自然を学べる子ども向けワークショップが開催。ハワイアン・クラフト作成やインタラクティブ展示で、乳幼児から小学生まで楽しめます。",
-      "date": "11月全期間（通年開催）",
-      "place": "1525 Bernice St, Honolulu, HI 96817",
+      "title": "Bishop Museum November Programs",
+      "description": "ハワイの歴史と文化を学べる博物館。11月はハワイアン文化月間に関連したファミリー向けワークショップや展示が充実。子どもも参加できる体験型プログラムが豊富です。",
+      "date": "11月上旬〜下旬",
+      "place": "ビショップ・ミュージアム、ホノルル",
       "link": "https://www.bishopmuseum.org/",
       "free": false
-    },
-    {
-      "title": "サンセット・ビーチ・クリーンアップ&ビーチ・デー",
-      "description": "コミュニティ主導のビーチクリーンアップイベント。家族で海岸環境学習と海遊びが同時に楽しめる無料プログラム。子どもの環境教育に最適です。",
-      "date": "11月（毎月開催）",
-      "place": "ワイキキビーチ及びハナウマ湾（オアフ島南部）",
-      "link": "https://hawaiitourism.org/",
-      "free": true
     }
   ],
   "source": "Claude AI 生成",
   "sourceUrl": "",
-  "updatedAt": "2026-11-26T05:38:50.842Z"
+  "updatedAt": "2026-11-30T04:41:56.301Z"
 }

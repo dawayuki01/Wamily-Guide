@@ -1,47 +1,47 @@
 {
   "items": [
     {
-      "title": "ソウルランタンフェスティバル",
-      "description": "清渓川に色とりどりのランタンが灯され、幻想的な光の祭りが開催されます。家族で夜間散策でき、子どもも楽しめる美しいイベントです。",
-      "date": "11月中旬〜下旬",
-      "place": "清渓川一帯（ソウル市鍾路区）",
-      "link": "https://www.visitseoul.net/",
-      "free": true
-    },
-    {
-      "title": "南山公園の秋の紅葉トレッキング",
-      "description": "11月は紅葉が見頃を迎える南山公園。家族向けの短コース多数あり、タワーも併設。子どもでも気軽に自然を満喫できます。",
-      "date": "11月上旬〜下旬",
-      "place": "南山公園（ソウル市中区南山）",
-      "link": "https://parks.seoul.go.kr/parks/introduce",
-      "free": true
-    },
-    {
-      "title": "スタジアムH2O冬季キャンプ準備イベント",
-      "description": "子ども向けスポーツ体験プログラムや水遊びゾーン。乳幼児から小学生まで参加できる屋内・屋外アクティビティが充実しています。",
-      "date": "11月中旬",
-      "place": "Olympic Park（ソウル市松坡区）",
-      "link": "https://www.osp.or.kr/",
-      "free": false
-    },
-    {
-      "title": "ソウル子ども大公園の秋祭り",
-      "description": "子ども向け体験プログラム、動物園、乗り物、工作教室など多彩な催し。家族で丸一日楽しめる秋シーズンの特別イベント開催。",
+      "title": "ソウル紅葉狩り（南山・北漢山など）",
+      "description": "11月がピークの紅葉スポット。南山タワー周辺や北漢山での散策は子どもにも人気。自然の中でのハイキングやピクニック。",
       "date": "11月上旬〜中旬",
-      "place": "ソウル子ども大公園（ソウル市広津区）",
-      "link": "https://www.seoulchildrenpark.org/",
+      "place": "南山公園・北漢山国立公園（ソウル市内各所）",
+      "link": "https://korean.visitseoul.net/",
+      "free": true
+    },
+    {
+      "title": "清渓川（チョンggye-cheon）イルミネーション",
+      "description": "11月後半から始まる冬のイルミネーション。清渓川沿いの散策は子連れに最適。夜間の美しいライトアップが特徴。",
+      "date": "11月下旬〜1月",
+      "place": "清渓川・ソウル市鍾路区",
+      "link": "https://korean.visitseoul.net/",
+      "free": true
+    },
+    {
+      "title": "ソウル子ども大公園・秋の特別プログラム",
+      "description": "子ども向け体験施設。11月は秋祭りやワークショップなど季節イベント開催。動物園も併設で家族向けコンテンツ充実。",
+      "date": "11月通年",
+      "place": "ソウル子ども大公園・ソウル市広津区",
+      "link": "https://www.seoulchildrenspark.or.kr/",
       "free": false
     },
     {
-      "title": "コエックス・クリスマスプレシーズン展示＆マーケット",
-      "description": "11月後半からクリスマス準備モードに。子ども向けワークショップ、キャラクターグリーティング、家族向けマーケットが開催されます。",
-      "date": "11月下旬〜12月",
-      "place": "COEX（ソウル市江南区テヘラン路）",
-      "link": "https://www.coex.co.kr/",
+      "title": "釜山国際市場・ロッテワールド感謝祭イベント",
+      "description": "11月後半のロッテワールドの感謝祭。子ども向けアトラクションの割引やキャラクターイベント。家族向け特別パッケージあり。",
+      "date": "11月下旬",
+      "place": "ロッテワールド・ソウル市松坡区",
+      "link": "https://www.lotteworld.com/",
       "free": false
+    },
+    {
+      "title": "梨泰院グローバルフェスティバル・秋フェア",
+      "description": "多国籍フード・グッズの露店。子ども向けワークショップや音楽ステージ。国際的な雰囲気で家族で楽しめる。",
+      "date": "11月中旬（開催日は毎年異なる）",
+      "place": "梨泰院・ソウル市龍山区",
+      "link": "https://korean.visitseoul.net/",
+      "free": true
     }
   ],
   "source": "Claude AI 生成",
   "sourceUrl": "",
-  "updatedAt": "2026-11-26T05:38:59.509Z"
+  "updatedAt": "2026-11-30T04:42:05.098Z"
 }
