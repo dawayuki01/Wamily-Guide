@@ -1,47 +1,47 @@
 {
   "items": [
     {
-      "title": "ストックホルム・クリスマスマーケット",
-      "description": "ガムラスタン旧市街で開催される北欧最大級のクリスマスマーケット。クリスマスデコレーション、工芸品、子ども向けの乗り物や飲食が楽しめます。11月下旬から12月末まで開催されます。",
-      "date": "11月下旬〜12月",
-      "place": "ガムラスタン（Gamla Stan）、ストックホルム旧市街",
-      "link": "https://www.visitstockholm.com/",
+      "title": "クリスマスマーケット（ガムラスタン）",
+      "description": "ストックホルムの旧市街で開催される伝統的なクリスマスマーケット。クリスマスデコレーション、手工芸品、温かい飲み物が楽しめ、子どもも楽しめる雰囲気です。",
+      "date": "12月上旬〜12月下旬",
+      "place": "Gamla Stan（ガムラスタン旧市街）、ストックホルム市街地",
+      "link": "https://www.stockholm.se",
       "free": true
     },
     {
-      "title": "スキャンセン野外博物館の冬支度イベント",
-      "description": "北欧の伝統建築と動物を見学できるスキャンセン。11月は秋から冬への移り変わりを体験でき、子どもたちが動物たちの様子やスウェーデン民族の季節行事について学べます。",
-      "date": "11月上旬〜下旬",
-      "place": "Skansen, Djurgårdsvägen 49-51, Stockholm",
-      "link": "https://www.skansen.se/",
+      "title": "スカンセン野外博物館のクリスマス",
+      "description": "北欧最大の野外博物館がクリスマス仕様に。伝統的なスウェーデン・クリスマスの雰囲気を体験でき、子ども向けイベントやお菓子販売があります。",
+      "date": "12月初旬〜12月下旬",
+      "place": "Skansen, Djurgårdsvägen 49-51, 115 21 Stockholm",
+      "link": "https://www.skansen.se",
       "free": false
     },
     {
-      "title": "ジュールマルクナッド（Joulmarknad）- 北欧クリスマスフェア",
-      "description": "デジャルデン地区で開催される家族向けクリスマスフェア。ハンドメイド雑貨、地元産の食べ物、子ども工作教室など多くの屋外・屋内アクティビティが楽しめます。",
-      "date": "11月中旬〜下旬",
-      "place": "デジャルデン（Degrarden）、ストックホルム",
+      "title": "グロータ公園でのアイススケート",
+      "description": "ストックホルムの冬の風物詩。子ども向けスケート教室もあり、家族で楽しめます。12月は気温が低く、コンディションが最高です。",
+      "date": "12月中旬〜2月下旬",
+      "place": "Kungsträdgården（クングストレッドゴーデン公園）、ストックホルム中心部",
+      "link": "https://www.stockholm.se",
+      "free": false
+    },
+    {
+      "title": "スウェーデン王立劇場のクリスマス公演",
+      "description": "子ども向けバレエやクリスマス音楽公演が開催されます。家族で本格的なエンターテインメントを楽しめます。",
+      "date": "12月上旬〜12月下旬",
+      "place": "Kungliga Operan, Gustav Adolfs torg 2, 111 52 Stockholm",
+      "link": "https://www.operan.se",
+      "free": false
+    },
+    {
+      "title": "ノーベル賞授賞式関連イベント",
+      "description": "12月10日のノーベル賞授賞式前後、ストックホルムはお祝いムードに。市内各所で無料の装飾見学やパブリックビューイングが楽しめます。",
+      "date": "12月初旬〜12月10日前後",
+      "place": "コンサートホール周辺、ストックホルム市街地",
       "link": "",
       "free": true
-    },
-    {
-      "title": "ジュールグッペン（Juulgubben）クリスマスデコレーション・イルミネーション",
-      "description": "ストックホルムの街中にクリスマスイルミネーションが装飾される季節。公園やシテイ中心部の散策が楽しく、家族で無料でクリスマスの雰囲気を楽しめます。",
-      "date": "11月上旬〜",
-      "place": "ストックホルム市内全域（特にノルマルム地区・アルストレーム）",
-      "link": "https://www.visitstockholm.com/",
-      "free": true
-    },
-    {
-      "title": "グローナ・ルンド遊園地のクリスマス企画",
-      "description": "ストックホルム最大のアミューズメントパークが11月からクリスマス仕様に。子ども向けアトラクション、クリスマス装飾、特別イベントが開催され、家族で一日楽しめます。",
-      "date": "11月上旬〜12月",
-      "place": "Gröna Lund, Allmänna Vägen 9, Stockholm",
-      "link": "https://www.gronalund.com/",
-      "free": false
     }
   ],
   "source": "Claude AI 生成",
   "sourceUrl": "",
-  "updatedAt": "2026-11-30T04:41:09.172Z"
+  "updatedAt": "2026-12-03T22:26:52.982Z"
 }

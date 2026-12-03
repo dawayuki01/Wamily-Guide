@@ -1,47 +1,47 @@
 {
   "items": [
     {
-      "title": "Honolulu Zoo Free Admission Day",
-      "description": "ホノルル動物園の入園料が無料になる特別な日。11月には数回の無料日があり、子どもたちが動物たちとふれあえます。園内はハワイの動物や世界の生き物が展示されています。",
-      "date": "11月中旬（毎月特定日）",
-      "place": "ホノルル動物園（Honolulu Zoo）、ワイキキ",
-      "link": "https://www.honoluluzoo.org/",
+      "title": "ホノルル・シティ・ライツ",
+      "description": "ダウンタウン・ホノルルが美しくライトアップされるクリスマスシーズンのイベント。ツリーの点灯式、パレード、ライブパフォーマンスがあり、家族向けに最適です。",
+      "date": "12月上旬〜下旬",
+      "place": "ダウンタウン・ホノルル、フォートストリートモール付近",
+      "link": "https://www.honolulucitylights.org",
       "free": true
     },
     {
-      "title": "Makiki Valley Trail ハイキング",
-      "description": "オアフ島中心部の渓谷を歩くファミリー向けハイキング。往復約2時間で初心者向け。熱帯雨林の景色、滝、溪流が楽しめます。朝早くがおすすめ。野外活動で自然を満喫できます。",
-      "date": "11月下旬（通年可能）",
-      "place": "マキキ渓谷トレイル（Makiki Valley Trail）、ホノルル",
-      "link": "https://dlnr.hawaii.gov/dofaw/",
+      "title": "カメハメハ・スクール・キャンプス・アロハ・フェスティバル",
+      "description": "ハワイ文化とクリスマスを融合させたフェスティバル。フラダンス、音楽、工芸品販売、子ども向けワークショップが楽しめます。",
+      "date": "12月中旬",
+      "place": "カメハメハ・スクール・ランチ（オアフ島中部）",
+      "link": "https://www.ksbe.edu",
+      "free": false
+    },
+    {
+      "title": "スノーケリング体験（ハナウマ湾）",
+      "description": "ハワイ固有の色とりどりの魚を観察できる浅瀬のビーチ。12月は水温も穏やか。乳幼児も楽しめるビーチ散策が可能です。",
+      "date": "12月通年",
+      "place": "ハナウマ湾自然保護区、オアフ島東側",
+      "link": "https://www.honolulu.gov/parks-recreation/beaches/hanaumabaystatepark.html",
+      "free": false
+    },
+    {
+      "title": "ホノルル・ズー・ホリデー・フェスティバル",
+      "description": "ホノルル・ズーのクリスマスイベント。装飾、特別な餌やり体験、サンタとの撮影コーナーなど、子ども向けプログラムが充実しています。",
+      "date": "12月中旬〜下旬",
+      "place": "ホノルル・ズー、ワイキキ",
+      "link": "https://www.honoluluzoo.org",
+      "free": false
+    },
+    {
+      "title": "カイア・オアフ（無料ビーチアクセス）",
+      "description": "白い砂浜とエメラルドグリーンの海。家族向けレッスンも開催。12月の穏やかな波と温暖な気候で、幼い子どもでも安全に楽しめます。",
+      "date": "12月通年",
+      "place": "カイア・ビーチ、ワイキキ（Kalua Ave沿い）",
+      "link": "",
       "free": true
-    },
-    {
-      "title": "Honolulu International Film Festival Kids Programs",
-      "description": "子ども向けの短編映画や教育的なコンテンツが楽しめるプログラム。ファミリー向けの映画上映会が開催され、娯楽と学習が融合します。",
-      "date": "11月上旬〜中旬",
-      "place": "ホノルル市内各所（映画館・文化施設）",
-      "link": "https://www.hiff.org/",
-      "free": false
-    },
-    {
-      "title": "Honolulu Marathon Expo & Family Fun Zone",
-      "description": "マラソン大会の前夜祭イベント。家族向けのエキスポで、ハワイの文化体験ブース、子ども向けアクティビティ、地元の食べ物などが楽しめます。多くの無料コーナーあり。",
-      "date": "11月下旬",
-      "place": "ホノルル（イベント会場はワイキキ周辺）",
-      "link": "https://www.honolulumarathon.org/",
-      "free": false
-    },
-    {
-      "title": "Bishop Museum November Programs",
-      "description": "ハワイの歴史と文化を学べる博物館。11月はハワイアン文化月間に関連したファミリー向けワークショップや展示が充実。子どもも参加できる体験型プログラムが豊富です。",
-      "date": "11月上旬〜下旬",
-      "place": "ビショップ・ミュージアム、ホノルル",
-      "link": "https://www.bishopmuseum.org/",
-      "free": false
     }
   ],
   "source": "Claude AI 生成",
   "sourceUrl": "",
-  "updatedAt": "2026-11-30T04:41:56.301Z"
+  "updatedAt": "2026-12-03T22:27:40.923Z"
 }

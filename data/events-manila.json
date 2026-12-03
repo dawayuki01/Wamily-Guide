@@ -1,47 +1,47 @@
 {
   "items": [
     {
-      "title": "Philippines National Arts Month - 子ども向けアート展示・ワークショップ",
-      "description": "11月はフィリピン全土で芸術月間。マニラの美術館やギャラリーで子ども向けのアート体験、ペイント教室、工芸ワークショップが開催されます。文化的な体験ができます。",
-      "date": "11月全体",
-      "place": "National Museum of the Philippines、SM MOA Arts & Design Center ほか マニラ市内各所",
-      "link": "https://www.tourism.gov.ph/",
-      "free": true
-    },
-    {
-      "title": "Makati Uptown Mall - Christmas Bazaar & Family Festival",
-      "description": "11月後半からのクリスマスシーズン開幕。子ども向けゲーム、キャラクターミート、家族向けイベントが多数。駐車場完備で動きやすく、乳幼児連れに便利です。",
-      "date": "11月下旬〜12月",
-      "place": "Uptown Mall, 36th Street corner 11th Avenue, Makati City",
-      "link": "https://www.uptownmall.com.ph/",
-      "free": true
-    },
-    {
-      "title": "Pasig River Eco Park - 自然観察と屋外アクティビティ",
-      "description": "マニラ郊外の自然公園。川沿いのウォーキングコース、自転車レンタル、野鳥観察が楽しめます。11月は気候が良く家族連れに最適。ネイチャーツアーも利用できます。",
-      "date": "11月全体（毎日営業）",
-      "place": "Pasig River Eco Park, Barangay Napindan, Pasig City",
-      "link": "https://www.tripadvisor.com/Attraction_Review-g317155-d6726339-Reviews-Pasig_River_Eco_Park-Pasig_City_Calabarzon_Region_CALABARZON.html",
+      "title": "クリスマス・フェスティバル（SM モール・オブ・アジア）",
+      "description": "フィリピン最大級のショッピングモールで開催されるクリスマスイベント。イルミネーション、キャラクターグリーティング、子ども向けアトラクションが満載。",
+      "date": "12月1日〜25日",
+      "place": "SM Mall of Asia, Pasay City, Metro Manila",
+      "link": "https://www.smmallofasia.com.ph",
       "free": false
     },
     {
-      "title": "Manila Ocean Park - 海洋生物展示と子ども向けプログラム",
-      "description": "水族館・海洋テーマパーク。イルカショー、タッチプール、子ども向けの海の生き物教室が充実。屋外遊び広場もあり、小学生向けに特に人気があります。",
-      "date": "11月全体（通年営業）",
-      "place": "Manila Ocean Park, Rizal Park, Manila",
-      "link": "https://www.manilaoceanpark.com/",
+      "title": "ライトニング・フェスティバル・オブ・ライツ",
+      "description": "フィリピン最大規模のクリスマスイルミネーション。歩きながら装飾を楽しむ屋外アクティビティで、家族向けフォトスポットも豊富。",
+      "date": "12月1日〜31日",
+      "place": "Enchanted Kingdom, Sta. Rosa, Laguna（マニラから近郊）",
+      "link": "https://www.enchantedkingdom.com.ph",
       "free": false
     },
     {
-      "title": "Luneta Park（リサール公園）- 無料の屋外家族スポット",
-      "description": "マニラの中心的な公園。広い芝生、子ども向けプレイグラウンド、池での白鳥ボート体験。11月の気候は涼しく快適。ピクニックに最適で家族連れで賑わいます。",
-      "date": "11月全体（毎日開放）",
-      "place": "Rizal Park (Luneta), Manila",
-      "link": "https://www.tourism.gov.ph/",
+      "title": "フィリピン国立博物館のクリスマス特別展示＆ワークショップ",
+      "description": "子ども向けのクリスマスクラフト教室や工作ワークショップを開催。フィリピン文化を学びながら創作活動ができます。",
+      "date": "12月中旬〜下旬（日程は要確認）",
+      "place": "National Museum of the Philippines, Manila",
+      "link": "https://www.nationalmuseum.gov.ph",
       "free": true
+    },
+    {
+      "title": "マニラ湾沿岸ウォーキング・フェスティバル",
+      "description": "マニラ湾の景色を楽しみながらのファミリー向けウォーキングイベント。早朝開催で、夕焼けの美しい時間帯に散歩できます。",
+      "date": "12月第2日曜日（通常）",
+      "place": "Manila Bay Area, Roxas Boulevard",
+      "link": "https://www.tourism.gov.ph",
+      "free": true
+    },
+    {
+      "title": "スターシティ・クリスマスワンダーランド",
+      "description": "テーマパークのクリスマス仕様イベント。ライドアトラクション、キャラクターパレード、子ども向けゲーム施設が充実。",
+      "date": "12月1日〜31日",
+      "place": "Star City, Pasay City, Metro Manila",
+      "link": "https://www.star-city.com.ph",
+      "free": false
     }
   ],
   "source": "Claude AI 生成",
   "sourceUrl": "",
-  "updatedAt": "2026-11-30T04:41:37.812Z"
+  "updatedAt": "2026-12-03T22:27:21.025Z"
 }

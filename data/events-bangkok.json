@@ -1,47 +1,47 @@
 {
   "items": [
     {
-      "title": "ロイクラトン祭り（灯篭流し祭り）",
-      "description": "タイの伝統的な灯篭流しの祭り。チャオプラヤー川沿いで家族で楽しめます。11月の満月の夜に開催され、子どもたちも灯篭を流す体験ができます。",
-      "date": "11月中旬（満月の日）",
-      "place": "チャオプラヤー川沿い全域、特にルンピニー公園、ワット・ポー周辺",
-      "link": "https://www.tatnews.org/",
+      "title": "バンコク・クリスマス・フェスティバル",
+      "description": "エンポリアムやセントラルワールドなど大型ショッピングモールでのクリスマスデコレーション・イルミネーション。子ども向けアクティビティ、サンタとの写真撮影、クリスマスマーケットなど。",
+      "date": "12月上旬〜12月25日",
+      "place": "セントラルワールド・エンポリアム・ザ・ミレニアム・ハイアット他",
+      "link": "https://www.bangkoktourist.com/",
       "free": true
     },
     {
-      "title": "サイアム・パラゴン水族館の季節プログラム",
-      "description": "東南アジア最大級の水族館で、乳幼児向けの触れ合いコーナーや、小学生向けの海洋生物学習プログラムを開催。11月は涼しく快適な季節です。",
-      "date": "11月通年",
-      "place": "Siam Square, Pathumwan, Bangkok 10330（BTS Siam駅直結）",
-      "link": "https://www.siamparagon.co.th/en",
-      "free": false
-    },
-    {
-      "title": "チャトゥチャック・ウィークエンド・マーケット",
-      "description": "世界最大級の週末マーケット。子ども向けおもちゃ、衣類、食べ物が豊富。朝方は比較的空いており、子連れで歩きやすい時間帯です。",
-      "date": "11月毎週土日",
-      "place": "Chatuchak Park, Kamphaeng Phet 2 Rd, Bangkok 10900",
-      "link": "https://www.chatuchakmarket.org/",
+      "title": "サイアムスクエア クリスマス・ニューイヤー・マーケット",
+      "description": "子ども向けアクティビティ・ワークショップ・乗り物・フードコート・クラフト体験が充実。家族向けに工作やゲーム、ステージパフォーマンスなど。",
+      "date": "12月中旬〜12月31日",
+      "place": "サイアムスクエア、サイアムパラゴン周辺（バンコク中心部）",
+      "link": "https://www.bangkoktourist.com/",
       "free": true
     },
     {
-      "title": "ドゥシット動物園",
-      "description": "バンコク最古の動物園で、象との餌やりやジャングル列車乗車など子ども向けアクティビティが充実。11月は涼しく歩きやすい季節です。",
-      "date": "11月通年",
-      "place": "Rama V Road, Dusit, Bangkok 10300",
-      "link": "https://www.dusitzoo.org/",
+      "title": "ルンピニ公園でのサイクリング・ジョギング体験",
+      "description": "バンコク最大の屋外公園。子ども向けレンタル自転車、池での水遊び、広場でのピクニック。朝の涼しい時間帯に家族で自然を楽しめます。",
+      "date": "12月全期間（特に朝6時〜9時）",
+      "place": "ルンピニ公園（Lumphini Park）、ラマ4世通り沿い",
+      "link": "https://www.bangkoktourist.com/",
+      "free": true
+    },
+    {
+      "title": "サファリワールド バンコク スペシャルクリスマスイベント",
+      "description": "動物園・サファリ体験施設での季節限定プログラム。動物との触れ合い、クリスマス特別ショー、乗り物アトラクション。乳幼児から小学生まで楽しめます。",
+      "date": "12月上旬〜12月31日",
+      "place": "サファリワールド（Safari World）、ラッチャブリー県（バンコク郊外30km）",
+      "link": "https://www.safariworld.com/",
       "free": false
     },
     {
-      "title": "ベンジャロン・マーケット（Benjakitti Market Evening Bazaar）",
-      "description": "地元家族向けのナイトマーケット。タイ料理や子ども向けスナック、工芸品が揃います。夕方から夜間営業で、涼しい時間帯に家族で散策できます。",
-      "date": "11月通年（木〜日夜間営業）",
-      "place": "Benjakitti Park, Sukhumvit Rd, Bangkok 10110",
-      "link": "",
+      "title": "チャトゥチャックウィークエンドマーケット クリスマスコーナー",
+      "description": "世界最大級の週末マーケット。クリスマスシーズンには子ども向けおもちゃ・服・クラフト品が充実。屋外散策しながら家族で買い物・食事を楽しめます。",
+      "date": "12月の土日（12月7・8、14・15、21・22、28・29日）",
+      "place": "チャトゥチャック・ウィークエンドマーケット（Chatuchak Market）、バンコク北部",
+      "link": "https://www.chatuchakmarket.com/",
       "free": true
     }
   ],
   "source": "Claude AI 生成",
   "sourceUrl": "",
-  "updatedAt": "2026-11-30T04:41:27.642Z"
+  "updatedAt": "2026-12-03T22:27:12.815Z"
 }

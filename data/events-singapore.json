@@ -1,47 +1,47 @@
 {
   "items": [
     {
-      "title": "シンガポール・クリスマス・フェスティバル",
-      "description": "オーチャード通りの豪華なイルミネーション、クリスマスマーケット、子ども向けアクティビティが楽しめる。家族向けの無料イベントも多数開催されます。",
-      "date": "11月中旬〜12月25日",
-      "place": "オーチャード通り（Orchard Road）",
+      "title": "クリスマス・ライトアップ（オーチャード・ロード）",
+      "description": "シンガポール最大のショッピング街がクリスマスイルミネーションで彩られます。子どもも楽しめる華やかなライトアップと、クリスマスマーケットでの買い物が楽しめます。",
+      "date": "12月上旬〜12月下旬",
+      "place": "オーチャード・ロード（Orchard Road）、シンガポール中心部",
       "link": "https://www.stb.gov.sg/",
       "free": true
     },
     {
-      "title": "シンガポール動物園 キッズの日スペシャル",
-      "description": "動物園特別プログラムでは、給餌体験や動物教室など子ども向けのインタラクティブなアクティビティが実施されます。乳幼児から小学生まで楽しめます。",
-      "date": "11月通年開催（イベント日程は変動）",
-      "place": "シンガポール動物園（80 Mandai Lake Road）",
-      "link": "https://www.zoo.com.sg/",
+      "title": "シンガポール・クリスマス・フェスティバル",
+      "description": "マリーナ・ベイで開催される季節イベント。クリスマスマーケット、子ども向けアトラクション、ライトショー、フード屋台が集結し、家族で終日楽しめます。",
+      "date": "12月中旬〜12月下旬",
+      "place": "マリーナ・ベイ地区（Marina Bay），シンガポール",
+      "link": "",
       "free": false
     },
     {
-      "title": "深セン湖公園でのファミリー向けアウトドア活動",
-      "description": "散策路でのピクニック、池でのボート体験、子ども遊び場での活動。自然の中でのリラックスした時間を家族で楽しめます。紅葉の季節の景観も美しい。",
-      "date": "11月上旬〜下旬",
-      "place": "シンセン湖公園（Sungei Serangoon Park）",
-      "link": "https://www.nparks.gov.sg/",
+      "title": "シンガポール・ボタニック・ガーデン（季節の花と野外活動）",
+      "description": "広大な庭園で季節の花々を鑑賞。子ども向けの散策路やピクニックエリアがあり、無料で入園できます。自然の中で家族でリラックスできるスポットです。",
+      "date": "12月通年",
+      "place": "Singapore Botanic Gardens, 1 Cluny Road, Singapore 259569",
+      "link": "https://www.sbg.org.sg/",
       "free": true
     },
     {
-      "title": "シンガポール科学館 ファミリー向けワークショップ",
-      "description": "子ども向けの科学実験ワークショップ、STEAM関連プログラムが開催。乳幼児向けのセンサリーコーナーも充実。対話型展示で学びながら遊べます。",
-      "date": "11月通年開催（週末中心）",
-      "place": "シンガポール科学館（15 Science Centre Road）",
-      "link": "https://www.sciencecentre.sg/",
+      "title": "チルドレンズ・フェスティバル（ユニバーサル・スタジオ・シンガポール）",
+      "description": "ユニバーサル・スタジオで開催される子ども向け特別イベント。キャラクターミート、子ども向けショー、家族向けアトラクションが充実しています。",
+      "date": "12月下旬（クリスマス期間）",
+      "place": "Universal Studios Singapore, Sentosa Island, Singapore",
+      "link": "https://www.universalstudiosingapore.com/",
       "free": false
     },
     {
-      "title": "深セン川サイクリングトレイル＆ピクニック",
-      "description": "家族向けの比較的平坦なサイクリング道。レンタサイクルで川沿いの風景を楽しむアウトドア体験。途中のピクニックスポットで休憩できます。",
-      "date": "11月上旬〜下旬",
-      "place": "深セン川サイクリングトレイル（Serangoon Central）",
-      "link": "https://www.nparks.gov.sg/",
+      "title": "セントーサ島のビーチ・アクティビティと野外イベント",
+      "description": "セントーサ島のビーチで家族向けの水遊びやスポーツ体験。12月は温暖で海水浴に最適。多くのビーチアクティビティが無料または低価格で楽しめます。",
+      "date": "12月通年",
+      "place": "Sentosa Island, Singapore",
+      "link": "https://www.sentosa.com.sg/",
       "free": true
     }
   ],
   "source": "Claude AI 生成",
   "sourceUrl": "",
-  "updatedAt": "2026-11-30T04:41:18.095Z"
+  "updatedAt": "2026-12-03T22:27:02.074Z"
 }
