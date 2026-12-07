@@ -1,47 +1,47 @@
 {
   "items": [
     {
-      "title": "ハリウッド・クリスマス・パレード（Hollywood Christmas Parade）",
-      "description": "11月下旬に開催される、ハリウッド大通りでの豪華なクリスマスパレード。セレブリティ、フロート、マーチングバンドが登場し、家族向けの楽しいイベントです。",
-      "date": "11月下旬（例年11月下旬の日曜日）",
-      "place": "Hollywood Boulevard, Los Angeles, CA 90028",
-      "link": "https://www.hollywoodchristmasparade.com",
+      "title": "グリフィス天文台のホリデーライトアップ",
+      "description": "グリフィス天文台がクリスマスシーズンに特別ライトアップされます。夜間の屋外散策で、LA市街の夜景と天文台の光が楽しめる家族向けアクティビティです。",
+      "date": "12月上旬〜下旬",
+      "place": "Griffith Observatory, 2800 E Observatory Rd, Los Angeles, CA 90027",
+      "link": "https://www.griffithobservatory.org/",
       "free": true
     },
     {
-      "title": "グリフィス天文台のホリデーシーズン展示（Griffith Observatory Holiday Events）",
-      "description": "グリフィス天文台では秋冬にかけて天体観測やスペシャルプログラムを開催。家族向けのプラネタリウムショーや星空観察が楽しめます。",
-      "date": "11月中旬〜12月",
-      "place": "2800 E Observatory Rd, Los Angeles, CA 90027",
-      "link": "https://www.griffithobservatory.org",
+      "title": "ザ・グローブ（The Grove）のホリデーマーケット",
+      "description": "屋外ショッピングモール「ザ・グローブ」でクリスマスマーケットが開催。工芸品や地元商品の販売、イルミネーション、子ども向けアクティビティが楽しめます。",
+      "date": "12月上旬〜下旬",
+      "place": "The Grove, 189 The Grove Drive, Los Angeles, CA 90036",
+      "link": "https://www.thegroveLA.com/",
       "free": true
     },
     {
-      "title": "ハンティントン・ライブラリーの秋から冬の庭園散策（Huntington Library Gardens）",
-      "description": "広大な庭園で季節の花々を楽しめます。秋から初冬にかけてダリアやバラが咲き、子どもも楽しめる自然散策スポットです。",
-      "date": "11月中旬〜下旬",
-      "place": "1151 Oxford Rd, San Marino, CA 91108",
-      "link": "https://www.huntingtonlibrary.org",
+      "title": "サンタモニカ桟橋（Santa Monica Pier）のホリデーカーニバル",
+      "description": "サンタモニカ桟橋の遊園地がクリスマス仕様にデコレーション。太平洋を眺めながら観覧車やアトラクションで遊べる屋外アクティビティです。",
+      "date": "12月中旬〜下旬",
+      "place": "Santa Monica Pier, 200 Santa Monica Pier, Santa Monica, CA 90401",
+      "link": "https://www.santamonicapier.com/",
       "free": false
     },
     {
-      "title": "LAフラッグスのキッズデー（LA Flags Theme Park Kids Programs）",
-      "description": "テーマパークでは11月下旬からホリデーシーズンのキッズ向け特別プログラムが開始。乗り物や屋外アクティビティが家族向けに楽しめます。",
-      "date": "11月下旬〜12月",
-      "place": "1640 Magic Mountain Pkwy, Valencia, CA 91355",
-      "link": "https://www.sixflags.com/magicmountain",
+      "title": "LA自然史博物館のクリスマス特別展示",
+      "description": "恐竜展示室やミイラ展など常設展に加え、クリスマスシーズンの特別装飾と子ども向けワークショップが開催されます。",
+      "date": "12月全期間",
+      "place": "Natural History Museum of Los Angeles County, 900 Exposition Boulevard, Los Angeles, CA 90007",
+      "link": "https://www.nhm.org/",
       "free": false
     },
     {
-      "title": "サンタモニカ・ビーチでのアウトドアアクティビティ（Santa Monica Beach & Pier）",
-      "description": "温暖なロサンゼルスの11月は海でのアクティビティに最適。ビーチでの遊泳、ピアでのアトラクション、サイクリングなどが楽しめます。",
-      "date": "11月全期間",
-      "place": "200 Santa Monica Pier, Santa Monica, CA 90401",
-      "link": "https://www.santamonicapier.com",
+      "title": "サンタモニカビーチでのホリデー・ビーチデー",
+      "description": "12月のサンタモニカビーチは温暖で、家族でビーチ散策やサンドアート制作が楽しめます。クリスマスデコレーションされたビーチタウンの散策も人気です。",
+      "date": "12月全期間",
+      "place": "Santa Monica Beach, Santa Monica, CA 90401",
+      "link": "https://www.santamonica.com/",
       "free": true
     }
   ],
   "source": "Claude AI 生成",
   "sourceUrl": "",
-  "updatedAt": "2026-11-30T04:41:46.885Z"
+  "updatedAt": "2026-12-07T04:50:11.653Z"
 }

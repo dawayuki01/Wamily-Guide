@@ -1,47 +1,47 @@
 {
   "items": [
     {
-      "title": "クリスマス・ライトアップ（オーチャード・ロード）",
-      "description": "シンガポール最大のショッピング街がクリスマスイルミネーションで彩られます。子どもも楽しめる華やかなライトアップと、クリスマスマーケットでの買い物が楽しめます。",
-      "date": "12月上旬〜12月下旬",
+      "title": "クリスマス・ライトアップ（Orchard Road Christmas）",
+      "description": "オーチャード・ロードを中心としたクリスマスの豪華なイルミネーション。家族向けのショッピングモール内イベントやクリスマスマーケットも同時開催。",
+      "date": "12月上旬～下旬",
       "place": "オーチャード・ロード（Orchard Road）、シンガポール中心部",
       "link": "https://www.stb.gov.sg/",
       "free": true
     },
     {
-      "title": "シンガポール・クリスマス・フェスティバル",
-      "description": "マリーナ・ベイで開催される季節イベント。クリスマスマーケット、子ども向けアトラクション、ライトショー、フード屋台が集結し、家族で終日楽しめます。",
-      "date": "12月中旬〜12月下旬",
-      "place": "マリーナ・ベイ地区（Marina Bay），シンガポール",
-      "link": "",
-      "free": false
-    },
-    {
-      "title": "シンガポール・ボタニック・ガーデン（季節の花と野外活動）",
-      "description": "広大な庭園で季節の花々を鑑賞。子ども向けの散策路やピクニックエリアがあり、無料で入園できます。自然の中で家族でリラックスできるスポットです。",
-      "date": "12月通年",
-      "place": "Singapore Botanic Gardens, 1 Cluny Road, Singapore 259569",
+      "title": "シンガポール・ボタニック・ガーデン　クリスマス展示",
+      "description": "シンガポール・ボタニック・ガーデン内でクリスマステーマの花の装飾展示。広い庭園を家族でゆっくり散策できる屋外アクティビティ。",
+      "date": "12月上旬～下旬",
+      "place": "Singapore Botanic Gardens, 1 Cluny Road, Singapore",
       "link": "https://www.sbg.org.sg/",
       "free": true
     },
     {
-      "title": "チルドレンズ・フェスティバル（ユニバーサル・スタジオ・シンガポール）",
-      "description": "ユニバーサル・スタジオで開催される子ども向け特別イベント。キャラクターミート、子ども向けショー、家族向けアトラクションが充実しています。",
-      "date": "12月下旬（クリスマス期間）",
-      "place": "Universal Studios Singapore, Sentosa Island, Singapore",
-      "link": "https://www.universalstudiosingapore.com/",
+      "title": "シンガポール・サイエンス・センター　サマーホリデー・プログラム",
+      "description": "子ども向けの対話型展示と特別ワークショップ。STEM学習と実験体験が充実。プラネタリウムやオムニシアターも楽しめる。",
+      "date": "12月中旬～1月初旬",
+      "place": "Singapore Science Centre, 15 Science Centre Road, Singapore",
+      "link": "https://www.science.edu.sg/",
       "free": false
     },
     {
-      "title": "セントーサ島のビーチ・アクティビティと野外イベント",
-      "description": "セントーサ島のビーチで家族向けの水遊びやスポーツ体験。12月は温暖で海水浴に最適。多くのビーチアクティビティが無料または低価格で楽しめます。",
-      "date": "12月通年",
+      "title": "セントーサ島　ビーチクリーンアップ&ファミリーアクティビティ",
+      "description": "セントーサ島のビーチで家族で楽しめるクリーンアップイベントとビーチアクティビティ。シュノーケリングやサンド遊びが組み込まれることも。",
+      "date": "12月上旬～中旬",
       "place": "Sentosa Island, Singapore",
       "link": "https://www.sentosa.com.sg/",
+      "free": true
+    },
+    {
+      "title": "リバー・ホンコン・シーズナル・マーケット",
+      "description": "クリスマスシーズンの季節マーケット。地元工芸品、食べ物、クリスマスデコレーション販売。子ども向けワークショップや軽食コーナーも充実。",
+      "date": "12月中旬～下旬",
+      "place": "River Hongkong, Clarke Quay, Singapore",
+      "link": "",
       "free": true
     }
   ],
   "source": "Claude AI 生成",
   "sourceUrl": "",
-  "updatedAt": "2026-12-03T22:27:02.074Z"
+  "updatedAt": "2026-12-07T04:49:43.795Z"
 }
