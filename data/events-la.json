@@ -1,47 +1,47 @@
 {
   "items": [
     {
-      "title": "グリフィス天文台のホリデーライトアップ",
-      "description": "グリフィス天文台がクリスマスシーズンに特別ライトアップされます。夜間の屋外散策で、LA市街の夜景と天文台の光が楽しめる家族向けアクティビティです。",
+      "title": "グリフィス天文台のホリデーイルミネーション",
+      "description": "グリフィス天文台周辺がクリスマスイルミネーションで装飾され、無料で楽しめます。天文台の展示も見学でき、夜景とともにロサンゼルスの絶景を堪能できます。",
       "date": "12月上旬〜下旬",
-      "place": "Griffith Observatory, 2800 E Observatory Rd, Los Angeles, CA 90027",
+      "place": "Griffith Observatory, Los Angeles, CA 90027",
       "link": "https://www.griffithobservatory.org/",
       "free": true
     },
     {
-      "title": "ザ・グローブ（The Grove）のホリデーマーケット",
-      "description": "屋外ショッピングモール「ザ・グローブ」でクリスマスマーケットが開催。工芸品や地元商品の販売、イルミネーション、子ども向けアクティビティが楽しめます。",
-      "date": "12月上旬〜下旬",
-      "place": "The Grove, 189 The Grove Drive, Los Angeles, CA 90036",
-      "link": "https://www.thegroveLA.com/",
-      "free": true
-    },
-    {
-      "title": "サンタモニカ桟橋（Santa Monica Pier）のホリデーカーニバル",
-      "description": "サンタモニカ桟橋の遊園地がクリスマス仕様にデコレーション。太平洋を眺めながら観覧車やアトラクションで遊べる屋外アクティビティです。",
-      "date": "12月中旬〜下旬",
-      "place": "Santa Monica Pier, 200 Santa Monica Pier, Santa Monica, CA 90401",
-      "link": "https://www.santamonicapier.com/",
+      "title": "ハンティントン・ライブラリーのホリデー展示と庭園",
+      "description": "世界的に有名なハンティントン・ライブラリーが、クリスマス期間に特別な装飾と展示を行います。美しい庭園も整備されており、家族向けの特別プログラムも開催されます。",
+      "date": "12月初旬〜下旬",
+      "place": "1151 Oxford Road, San Marino, CA 91108",
+      "link": "https://www.huntingtonlibrary.org/",
       "free": false
     },
     {
-      "title": "LA自然史博物館のクリスマス特別展示",
-      "description": "恐竜展示室やミイラ展など常設展に加え、クリスマスシーズンの特別装飾と子ども向けワークショップが開催されます。",
+      "title": "サンタモニカ・ピアのホリデー・イベント",
+      "description": "太平洋沿いの遊園地がクリスマス仕様にデコレーションされ、観覧車やゲーム、屋台などを楽しめます。ビーチの散策も兼ねて、家族で過ごすのに最適です。",
       "date": "12月全期間",
-      "place": "Natural History Museum of Los Angeles County, 900 Exposition Boulevard, Los Angeles, CA 90007",
+      "place": "Santa Monica Pier, Santa Monica, CA 90401",
+      "link": "https://www.santamonicapier.com/",
+      "free": true
+    },
+    {
+      "title": "ロサンゼルス・ハーバー・フェスティバル（ビッグ・リグ・クリスマス）",
+      "description": "港湾エリアで大型船舶がホリデーイルミネーションで彩られ、無料で見学できます。家族向けの船舶見学ツアーやキッズアクティビティも開催される場合があります。",
+      "date": "12月上旬〜中旬",
+      "place": "LA Waterfront, Port of Los Angeles, San Pedro, CA",
+      "link": "https://www.portoflosangeles.org/",
+      "free": true
+    },
+    {
+      "title": "ロサンゼルス・カウンティ・自然史博物館のホリデー・プログラム",
+      "description": "恐竜やミイラなどの展示に加え、12月は子ども向けの特別ワークショップやストーリータイムを開催。クリスマス仕様のスペシャルイベントで学びながら楽しめます。",
+      "date": "12月初旬〜下旬",
+      "place": "900 Exposition Boulevard, Los Angeles, CA 90007",
       "link": "https://www.nhm.org/",
       "free": false
-    },
-    {
-      "title": "サンタモニカビーチでのホリデー・ビーチデー",
-      "description": "12月のサンタモニカビーチは温暖で、家族でビーチ散策やサンドアート制作が楽しめます。クリスマスデコレーションされたビーチタウンの散策も人気です。",
-      "date": "12月全期間",
-      "place": "Santa Monica Beach, Santa Monica, CA 90401",
-      "link": "https://www.santamonica.com/",
-      "free": true
     }
   ],
   "source": "Claude AI 生成",
   "sourceUrl": "",
-  "updatedAt": "2026-12-07T04:50:11.653Z"
+  "updatedAt": "2026-12-10T11:43:09.878Z"
 }

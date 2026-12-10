@@ -1,47 +1,47 @@
 {
   "items": [
     {
-      "title": "サイアム・パラゴン クリスマス・フェスティバル",
-      "description": "バンコク最大級のショッピングモールで開催されるクリスマスイベント。イルミネーション、キャラクターグリーティング、子ども向けワークショップが楽しめます。",
-      "date": "12月上旬〜下旬",
-      "place": "サイアム・パラゴン (Siam Paragon), 999 rama 1 road, Pathumwan",
-      "link": "https://www.siamparagon.co.th",
-      "free": false
-    },
-    {
-      "title": "チャトゥチャック・ウィークエンド・マーケット",
-      "description": "世界最大級の週末マーケット。子ども服、玩具、ペットコーナー、キッズ向け食べ物が充実。家族向けエリアも整備されており、一日楽しめます。",
-      "date": "毎週土日（12月全日）",
-      "place": "チャトゥチャック・ウィークエンド・マーケット, Phahonyothin Road, Chatuchak",
-      "link": "https://www.chatuchakmarket.org",
+      "title": "バンコク・クリスマス・マーケット",
+      "description": "セントラルワールド周辺で開催される大規模なクリスマスマーケット。クラフト品、おもちゃ、食べ物屋台が並び、子どもたちが楽しめる。イルミネーションやクリスマスデコレーションも美しい。",
+      "date": "12月初旬〜下旬",
+      "place": "セントラルワールド（Central World）、Siam Paragon周辺",
+      "link": "https://www.bangkoktourist.com/",
       "free": true
     },
     {
-      "title": "サファリワールド・クリスマス・スペシャル",
-      "description": "動物園とドライブスルーサファリの複合施設。クリスマスシーズンには特別装飾やサンタイベントが開催。子どもが動物との距離を近く感じられます。",
-      "date": "12月中旬〜下旬",
-      "place": "サファリワールド, 99 Moo 7, Ramindra Road, Samwa, Bangkok",
-      "link": "https://www.safariworld.com",
+      "title": "サイアム・パラゴン・クリスマスアイススケート",
+      "description": "サイアム・パラゴン内に設営される期間限定アイススケートリンク。家族向けに初心者レッスンも提供。子どもから大人まで冬の体験ができる人気アクティビティ。",
+      "date": "12月初旬〜1月初旬",
+      "place": "Siam Paragon (ナショナルスタジアム駅近く)",
+      "link": "https://www.siamparagon.com/",
       "free": false
     },
     {
-      "title": "ベンジャキティ・パーク・ボート・ツアー",
-      "description": "バンコク市内の池で野鳥観察やボートツアーが楽しめる公園。12月は野鳥の渡りの季節で、家族で自然観察ができます。ピクニックにも最適です。",
-      "date": "12月全期間（特に上旬〜中旬）",
-      "place": "ベンジャキティ・パーク, Ramintra Road, Bangkok",
-      "link": "",
+      "title": "オーキッド・ガーデン・フェスティバル",
+      "description": "ノンタブリー県のラッチャフィップ公園で開催される蘭花展示会。タイの国花・蘭の美しさを学べる。屋外でのんびり散策でき、子連れに最適。写真撮影スポットも豊富。",
+      "date": "12月中旬〜下旬",
+      "place": "Rajchaphiphat Park, Nonthaburi",
+      "link": "https://www.bangkoktourist.com/",
       "free": true
     },
     {
-      "title": "スアン・ルムのキッズ向けクリスマス・ワークショップ",
-      "description": "バンコク市民の憩いの公園で開催されるクリスマスイベント。工作教室、乗り物体験、ステージパフォーマンスなど、子ども向けプログラムが豊富です。",
-      "date": "12月中旬〜下旬",
-      "place": "スアン・ルム（Lumpini Park）, Rama IV Road, Lumphini",
-      "link": "",
+      "title": "サファリワールド・バンコク",
+      "description": "オープンエアのサファリドライブで野生動物を観察。ジラフセンターでキリンに餌やり体験も可能。12月は気候が涼しく動物たちも活動的で、子どもたちに最高の自然体験。",
+      "date": "12月通年営業（特に中旬以降が快適）",
+      "place": "Safari World, Minburi District, Bangkok",
+      "link": "https://www.safariworld.com/",
+      "free": false
+    },
+    {
+      "title": "キッザニア・バンコク・クリスマススペシャル",
+      "description": "子どもたちが実際の仕事を体験できる施設。12月はクリスマス特別プログラム・デコレーション・限定アクティビティが実施。乳幼児向け施設も充実。",
+      "date": "12月初旬〜下旬",
+      "place": "EmQuartier, Phrom Phong, Bangkok",
+      "link": "https://www.kidzania.com/th/en",
       "free": false
     }
   ],
   "source": "Claude AI 生成",
   "sourceUrl": "",
-  "updatedAt": "2026-12-07T04:49:53.262Z"
+  "updatedAt": "2026-12-10T11:42:50.896Z"
 }

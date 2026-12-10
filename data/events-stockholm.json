@@ -2,46 +2,46 @@
   "items": [
     {
       "title": "クリスマスマーケット（ガムラスタン）",
-      "description": "ストックホルム旧市街の中世の広場で開催される伝統的なクリスマスマーケット。クリスマスデコレーション、手工芸品、温かいお菓子が並び、家族向けの雰囲気です。",
-      "date": "12月上旬〜12月中旬",
-      "place": "Gamla Stan, Stortorget, Stockholm",
-      "link": "https://www.stockholmtown.com",
+      "description": "ストックホルム旧市街の魅力的なクリスマスマーケット。クリスマスデコレーション、伝統的なお菓子、手工芸品が並び、家族で季節の雰囲気を楽しめます。",
+      "date": "12月上旬〜下旬",
+      "place": "Gamla Stan, Stockholm",
+      "link": "https://www.stockholm.com",
       "free": true
     },
     {
-      "title": "スカンセン野外博物館のクリスマス展示",
-      "description": "北欧最大級の野外博物館で展開する19世紀風クリスマス。動物たち、伝統家屋の装飾、子ども向けクリスマスワークショップなど。乳幼児から楽しめます。",
-      "date": "12月上旬〜12月下旬",
-      "place": "Djurgårdsvagen 49-51, 115 21 Stockholm",
+      "title": "スカンセン野外博物館のクリスマス",
+      "description": "19世紀のスウェーデン農場でのクリスマス再現。伝統工芸ワークショップ、クリスマスビュッフェ、動物との触れ合いなど、子どもたちが楽しめる多彩なプログラムがあります。",
+      "date": "12月上旬〜下旬",
+      "place": "Skansen, Djurgårdsslätten 49-51, Stockholm",
       "link": "https://www.skansen.se",
       "free": false
     },
     {
-      "title": "ユールゴーデン島でのアイススケート",
-      "description": "ストックホルムの人気公園ユールゴーデン内のアイススケートリンク。家族向けレンタルスケート、初心者向けレッスンも可能。12月の屋外冬アクティビティです。",
-      "date": "12月中旬〜1月下旬",
-      "place": "Djurgården, Stockholm",
-      "link": "https://www.djurgarden.se",
+      "title": "ノーベル賞授賞式関連イベント",
+      "description": "12月10日開催のノーベル賞授賞式前後、市庁舎周辺でセレモニーや市民向けイベントが開催。ストックホルムの冬の特別な雰囲気を体験できます。",
+      "date": "12月10日前後",
+      "place": "Stockholms Stadshus, Hantverkargatan 1, Stockholm",
+      "link": "https://www.stockholm.se",
+      "free": true
+    },
+    {
+      "title": "スケート体験（屋外リンク）",
+      "description": "ストックホルム各地の屋外スケートリンクは冬シーズン営業。初心者向けレッスン有。北欧の冬を体験でき、家族みんなで楽しめる屋外アクティビティです。",
+      "date": "12月全体",
+      "place": "Kungsträdgården ほか複数の公園",
+      "link": "https://www.stockholm.com/en/activities-attractions/ice-skating",
       "free": false
     },
     {
-      "title": "ノーベル博物館のクリスマス企画",
-      "description": "ノーベル賞の歴史を学べる博物館で、子ども向けクリスマス特別プログラムを実施。科学体験やインタラクティブ展示で家族で楽しめます。",
-      "date": "12月上旬〜12月下旬",
-      "place": "Stortorget 2, 111 29 Stockholm",
-      "link": "https://www.nobelmuseum.se",
-      "free": false
-    },
-    {
-      "title": "サヴァッジョル温泉での冬アクティビティ",
-      "description": "ストックホルム郊外の温泉施設。12月の寒冷期に屋外温水プールで遊べる独特の体験。子ども用プール、家族向けサウナ付きです。",
-      "date": "12月中旬〜12月下旬",
-      "place": "Längbro Bad, Längbrovägen 109, 121 63 Johanneshov",
-      "link": "https://www.stockholm.se/kultur-och-fritid/bad-och-simhallar/",
+      "title": "子どもミュージアムの冬プログラム",
+      "description": "Junibacken（児童向け博物館）では冬季限定のクリスマスアクティビティ実施。物語の世界を舞台にしたワークショップやストーリー体験で、子どもの想像力を刺激します。",
+      "date": "12月全体",
+      "place": "Junibacken, Galärvarvsvägen 14, Stockholm",
+      "link": "https://www.junibacken.se",
       "free": false
     }
   ],
   "source": "Claude AI 生成",
   "sourceUrl": "",
-  "updatedAt": "2026-12-07T04:49:35.212Z"
+  "updatedAt": "2026-12-10T11:42:32.393Z"
 }

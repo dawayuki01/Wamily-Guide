@@ -1,47 +1,47 @@
 {
   "items": [
     {
-      "title": "クリスマス・ライトアップ（Orchard Road Christmas）",
-      "description": "オーチャード・ロードを中心としたクリスマスの豪華なイルミネーション。家族向けのショッピングモール内イベントやクリスマスマーケットも同時開催。",
-      "date": "12月上旬～下旬",
-      "place": "オーチャード・ロード（Orchard Road）、シンガポール中心部",
+      "title": "クリスマス・ライト・アップ",
+      "description": "オーチャード通りがイルミネーションで彩られます。家族で夜間の散歩を楽しめ、クリスマスマーケットも開催。無料で楽しめます。",
+      "date": "12月上旬〜下旬",
+      "place": "オーチャード通り（Orchard Road）、シンガポール中心部",
       "link": "https://www.stb.gov.sg/",
       "free": true
     },
     {
-      "title": "シンガポール・ボタニック・ガーデン　クリスマス展示",
-      "description": "シンガポール・ボタニック・ガーデン内でクリスマステーマの花の装飾展示。広い庭園を家族でゆっくり散策できる屋外アクティビティ。",
-      "date": "12月上旬～下旬",
-      "place": "Singapore Botanic Gardens, 1 Cluny Road, Singapore",
-      "link": "https://www.sbg.org.sg/",
+      "title": "マリーナ・ベイ・フロート・クリスマス・マーケット",
+      "description": "マリーナ・ベイ・エリアのクリスマスマーケット。フードスタンル、工芸品、子ども向けアクティビティが充実。夜景も美しい。",
+      "date": "12月上旬〜中旬",
+      "place": "マリーナ・ベイ（Marina Bay）周辺",
+      "link": "https://www.stb.gov.sg/",
       "free": true
     },
     {
-      "title": "シンガポール・サイエンス・センター　サマーホリデー・プログラム",
-      "description": "子ども向けの対話型展示と特別ワークショップ。STEM学習と実験体験が充実。プラネタリウムやオムニシアターも楽しめる。",
-      "date": "12月中旬～1月初旬",
-      "place": "Singapore Science Centre, 15 Science Centre Road, Singapore",
-      "link": "https://www.science.edu.sg/",
+      "title": "サンズ・チルドレンズ・ガーデン オリデイ・プログラム",
+      "description": "マリーナ・ベイ・サンズの屋上ガーデンで、クリスマスをテーマにした子ども向けワークショップや展示。植物学習も楽しめます。",
+      "date": "12月上旬〜中旬",
+      "place": "マリーナ・ベイ・サンズ（Marina Bay Sands），シンガポール",
+      "link": "https://www.marinabaysands.com/",
       "free": false
     },
     {
-      "title": "セントーサ島　ビーチクリーンアップ&ファミリーアクティビティ",
-      "description": "セントーサ島のビーチで家族で楽しめるクリーンアップイベントとビーチアクティビティ。シュノーケリングやサンド遊びが組み込まれることも。",
-      "date": "12月上旬～中旬",
-      "place": "Sentosa Island, Singapore",
-      "link": "https://www.sentosa.com.sg/",
+      "title": "EastCoast Park クリスマス・アクティビティ",
+      "description": "イーストコースト・パークでの屋外クリスマスイベント。サイクリング、ビーチアクティビティ、キッズゲーム、ホリデーマーケットが楽しめます。",
+      "date": "12月上旬〜下旬",
+      "place": "イーストコースト・パーク（East Coast Park）",
+      "link": "https://www.nparks.gov.sg/",
       "free": true
     },
     {
-      "title": "リバー・ホンコン・シーズナル・マーケット",
-      "description": "クリスマスシーズンの季節マーケット。地元工芸品、食べ物、クリスマスデコレーション販売。子ども向けワークショップや軽食コーナーも充実。",
-      "date": "12月中旬～下旬",
-      "place": "River Hongkong, Clarke Quay, Singapore",
-      "link": "",
-      "free": true
+      "title": "シンガポール動物園 サマー・シーズン・プログラム",
+      "description": "シンガポール動物園の夏季特別プログラム。クリスマスをテーマにした動物エンカウンター、フィーディングタイム、子ども向けワークショップ。",
+      "date": "12月上旬〜下旬",
+      "place": "シンガポール動物園（Singapore Zoo），80 Mandai Lake Road",
+      "link": "https://www.zoo.com.sg/",
+      "free": false
     }
   ],
   "source": "Claude AI 生成",
   "sourceUrl": "",
-  "updatedAt": "2026-12-07T04:49:43.795Z"
+  "updatedAt": "2026-12-10T11:42:40.920Z"
 }

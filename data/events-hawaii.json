@@ -1,47 +1,47 @@
 {
   "items": [
     {
-      "title": "ホノルル・シティ・ライツ",
-      "description": "ダウンタウン・ホノルルが美しくライトアップされるクリスマスシーズンのイベント。ツリーの点灯式、パレード、ライブパフォーマンスがあり、家族向けに最適です。",
+      "title": "ホノルル・シティ・ライツ（Honolulu City Lights）",
+      "description": "ダウンタウン・ホノルルが100万個以上のライトで装飾される期間限定イベント。家族向けのクリスマスパレード、音楽、フードブースなどが楽しめます。",
       "date": "12月上旬〜下旬",
-      "place": "ダウンタウン・ホノルル、フォートストリートモール付近",
+      "place": "ダウンタウン・ホノルル、市庁舎周辺（ハワイ州ホノルル市）",
       "link": "https://www.honolulucitylights.org",
       "free": true
     },
     {
-      "title": "カメハメハ・スクール・キャンプス・アロハ・フェスティバル",
-      "description": "ハワイ文化とクリスマスを融合させたフェスティバル。フラダンス、音楽、工芸品販売、子ども向けワークショップが楽しめます。",
-      "date": "12月中旬",
-      "place": "カメハメハ・スクール・ランチ（オアフ島中部）",
-      "link": "https://www.ksbe.edu",
-      "free": false
+      "title": "マノア滝トレッキング＆マノア・フォールズ・トレイル",
+      "description": "オアフ島の緑豊かなマノア渓谷でのハイキング。乳幼児はおんぶ紐で、幼児以上は歩行できます。熱帯雨林と滝の自然を体験できます。",
+      "date": "12月上旬〜下旬",
+      "place": "マノア・フォールズ・トレイル、ホノルル（3860 Manoa Rd, Honolulu, HI 96822）",
+      "link": "https://dlnr.hawaii.gov",
+      "free": true
     },
     {
-      "title": "スノーケリング体験（ハナウマ湾）",
-      "description": "ハワイ固有の色とりどりの魚を観察できる浅瀬のビーチ。12月は水温も穏やか。乳幼児も楽しめるビーチ散策が可能です。",
-      "date": "12月通年",
-      "place": "ハナウマ湾自然保護区、オアフ島東側",
-      "link": "https://www.honolulu.gov/parks-recreation/beaches/hanaumabaystatepark.html",
-      "free": false
-    },
-    {
-      "title": "ホノルル・ズー・ホリデー・フェスティバル",
-      "description": "ホノルル・ズーのクリスマスイベント。装飾、特別な餌やり体験、サンタとの撮影コーナーなど、子ども向けプログラムが充実しています。",
-      "date": "12月中旬〜下旬",
-      "place": "ホノルル・ズー、ワイキキ",
+      "title": "ホノルル動物園クリスマス・イルミネーション",
+      "description": "ホノルル動物園がクリスマス装飾とライトアップされ、昼間の動物鑑賞と夜間のイルミネーション両方が楽しめます。子ども向けの特別プログラムもあります。",
+      "date": "12月上旬〜下旬",
+      "place": "ホノルル動物園（151 Kapahulu Ave, Honolulu, HI 96815）",
       "link": "https://www.honoluluzoo.org",
       "free": false
     },
     {
-      "title": "カイア・オアフ（無料ビーチアクセス）",
-      "description": "白い砂浜とエメラルドグリーンの海。家族向けレッスンも開催。12月の穏やかな波と温暖な気候で、幼い子どもでも安全に楽しめます。",
-      "date": "12月通年",
-      "place": "カイア・ビーチ、ワイキキ（Kalua Ave沿い）",
-      "link": "",
+      "title": "カイルアビーチ・シュノーケリング体験",
+      "description": "オアフ島で最も美しいビーチの一つ。穏やかな海での浅瀬シュノーケリング、砂遊び、家族向けのウォータースポーツが楽しめます。",
+      "date": "12月上旬〜下旬",
+      "place": "カイルアビーチ、カイルア（170 Sukumvit Rd, Kailua, HI 96734）",
+      "link": "https://hawaiistateparks.org",
       "free": true
+    },
+    {
+      "title": "ハワイ子ども博物館（Hawaii Children's Museum）冬の特別展示",
+      "description": "室内で楽しめる対話型展示。12月は冬季のテーマ展示やワークショップが開催され、乳幼児から小学生まで年齢別プログラムがあります。",
+      "date": "12月上旬〜下旬",
+      "place": "ハワイ子ども博物館、ホノルル（4303 Diamond Head Rd, Honolulu, HI 96816）",
+      "link": "https://www.hawaiichildrensmuseum.org",
+      "free": false
     }
   ],
   "source": "Claude AI 生成",
   "sourceUrl": "",
-  "updatedAt": "2026-12-03T22:27:40.923Z"
+  "updatedAt": "2026-12-10T11:43:19.767Z"
 }

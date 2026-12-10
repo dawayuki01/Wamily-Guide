@@ -1,47 +1,47 @@
 {
   "items": [
     {
-      "title": "クリスマス・フェスティバル（SM モールやAyala Malls）",
-      "description": "マニラの大型ショッピングモールで開催されるクリスマスイベント。装飾、ライトアップ、キャラクターグリーティング、家族向けコンサート、ショーなどが楽しめます。",
-      "date": "12月上旬〜下旬",
-      "place": "SM Mall of Asia、Ayala Malls等 / マニラ市内複数箇所",
-      "link": "https://www.smmallofasia.com.ph",
+      "title": "クリスマスマーケット＆イルミネーション",
+      "description": "マニラ市内の商業施設でクリスマスマーケットが開催。工芸品や地元食材の販売、美しいイルミネーションが楽しめます。子ども向けのワークショップやキャロリングも。",
+      "date": "12月初旬～下旬",
+      "place": "SM モール・オブ・アジア（SM Mall of Asia）、グリーンベルト（Greenbelt）など複数地点",
+      "link": "https://www.tourism.gov.ph/",
       "free": true
     },
     {
-      "title": "パグウィグ・フェスティバル（Pagwigfest）",
-      "description": "パサイ市のビーチで開催される水上フェスティバル。子ども向けアクティビティ、ウォータースポーツ体験、ライブステージがあり、家族で楽しめるイベントです。",
-      "date": "12月中旬〜下旬",
-      "place": "パサイ・シティ沿岸部 / マニラ湾ビーチ",
+      "title": "スターシティ遊園地のクリスマス特別営業",
+      "description": "マニラの遊園地。12月にクリスマスイベント特別営業。メリーゴーラウンド、観覧車など子ども向けアトラクション多数。イルミネーション点灯も。",
+      "date": "12月中旬～下旬",
+      "place": "Star City, Entertainment City, Tambo, Pasay City",
+      "link": "https://www.star-city.com.ph/",
+      "free": false
+    },
+    {
+      "title": "フィリピン国立博物館の子ども向けプログラム",
+      "description": "世界遺産級の美術館。12月に子ども向けクイズラリーやワークショップを開催。フィリピンの歴史と文化を楽しく学べます。毎週日曜無料入場。",
+      "date": "12月中旬～下旬（毎週日曜無料）",
+      "place": "Philippine National Museum, Padre Burgos Ave, Ermita, Manila",
+      "link": "https://www.nationalmuseum.gov.ph/",
+      "free": true
+    },
+    {
+      "title": "マニラ湾サンセット・ビーチアクティビティ",
+      "description": "マニラ湾の水上公園でジェットスキーやバナナボート、シュノーケリング体験。12月は過ごしやすい気候で家族向けアクティビティに最適。",
+      "date": "12月初旬～下旬",
+      "place": "Manila Bay Water Sports, South Harbor, Port Area, Manila",
       "link": "",
-      "free": true
-    },
-    {
-      "title": "フィリピン国立博物館の子ども向けクリスマスワークショップ",
-      "description": "フィリピンの文化や自然に関する手作り体験プログラムやクリスマス特別展示。乳幼児〜小学生向けの学習ワークショップが開催されます。",
-      "date": "12月上旬〜下旬",
-      "place": "フィリピン国立博物館 / Padre Burgos Avenue, Manila",
-      "link": "https://www.nationalmuseum.gov.ph",
       "free": false
     },
     {
-      "title": "マニラ・オーシャン・パーク（Manila Ocean Park）のクリスマス特別プログラム",
-      "description": "水族館でクリスマス仕様の装飾とセイウチショーなどの特別表演が楽しめます。子ども向けのタッチプール体験やキャラクターとの撮影会もあります。",
-      "date": "12月上旬〜下旬",
-      "place": "Manila Ocean Park / CCP Complex, Roxas Boulevard, Manila",
-      "link": "https://www.manilaoceanpark.com",
-      "free": false
-    },
-    {
-      "title": "ラスピニャス・バンブー・オルガン周辺のクリスマスマーケット",
-      "description": "世界遺産のバンブー・オルガンがあるラスピニャス教会周辺で開催されるクリスマスマーケット。地元工芸品、食べ物、クリスマス装飾品が揃い、家族向けの屋外イベント。",
-      "date": "12月中旬〜下旬",
-      "place": "Las Piñas Bamboo Organ Church周辺 / Las Piñas City",
-      "link": "https://www.laspinas.gov.ph",
+      "title": "リサール公園でのピクニック＆屋外イベント",
+      "description": "マニラ最大級の公園。クリスマスシーズンに無料のアウトドアコンサートやキャロル会が開催。広大な芝生で子どもと家族ピクニック。",
+      "date": "12月中旬～下旬",
+      "place": "Rizal Park (Luneta Park), Padre Burgos Ave, Ermita, Manila",
+      "link": "https://www.tourism.gov.ph/destinations/regions/ncr",
       "free": true
     }
   ],
   "source": "Claude AI 生成",
   "sourceUrl": "",
-  "updatedAt": "2026-12-07T04:50:02.969Z"
+  "updatedAt": "2026-12-10T11:43:00.447Z"
 }
