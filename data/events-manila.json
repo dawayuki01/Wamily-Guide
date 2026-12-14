@@ -1,47 +1,47 @@
 {
   "items": [
     {
-      "title": "クリスマスマーケット＆イルミネーション",
-      "description": "マニラ市内の商業施設でクリスマスマーケットが開催。工芸品や地元食材の販売、美しいイルミネーションが楽しめます。子ども向けのワークショップやキャロリングも。",
-      "date": "12月初旬～下旬",
-      "place": "SM モール・オブ・アジア（SM Mall of Asia）、グリーンベルト（Greenbelt）など複数地点",
-      "link": "https://www.tourism.gov.ph/",
+      "title": "クリスマス・フェスティバル（マニラ各地）",
+      "description": "12月はフィリピンのクリスマスシーズン。ショッピングモール（SM モール・オブ・アジア、ロビンソンズなど）では大規模なクリスマスデコレーション、キャロル演奏、子ども向けアクティビティが開催されます。",
+      "date": "12月1日〜25日",
+      "place": "SM モール・オブ・アジア、ロビンソンズ・プレイスなど市内各地",
+      "link": "https://www.smdc.com",
       "free": true
     },
     {
-      "title": "スターシティ遊園地のクリスマス特別営業",
-      "description": "マニラの遊園地。12月にクリスマスイベント特別営業。メリーゴーラウンド、観覧車など子ども向けアトラクション多数。イルミネーション点灯も。",
-      "date": "12月中旬～下旬",
-      "place": "Star City, Entertainment City, Tambo, Pasay City",
-      "link": "https://www.star-city.com.ph/",
+      "title": "リサール公園（Rizal Park）での屋外遊び・散策",
+      "description": "マニラ中心部の広大な緑地公園。遊び場、子ども向け乗り物、湖での風景が楽しめます。12月は気候も良好で、家族連れに最適な屋外アクティビティスポット。",
+      "date": "通年（12月は最適シーズン）",
+      "place": "Rizal Park, Manila, Ermita",
+      "link": "https://www.tripadvisor.com/Tourism-g317155-Manila_Calabarzon_Region_Calabarzon_Mimaropa.html",
+      "free": true
+    },
+    {
+      "title": "スターシティ（Star City）クリスマス・スペシャル",
+      "description": "フィリピン最大級の遊園地。12月はクリスマス装飾とイルミネーション、子ども向けアトラクションが充実。乳幼児向けライドも多数あります。",
+      "date": "12月1日〜31日",
+      "place": "Star City, Paranaque, Manila",
+      "link": "https://www.starcity.com.ph",
       "free": false
     },
     {
-      "title": "フィリピン国立博物館の子ども向けプログラム",
-      "description": "世界遺産級の美術館。12月に子ども向けクイズラリーやワークショップを開催。フィリピンの歴史と文化を楽しく学べます。毎週日曜無料入場。",
-      "date": "12月中旬～下旬（毎週日曜無料）",
-      "place": "Philippine National Museum, Padre Burgos Ave, Ermita, Manila",
-      "link": "https://www.nationalmuseum.gov.ph/",
-      "free": true
+      "title": "国立子ども博物館（National Museum of the Philippines - Natural History）",
+      "description": "フィリピンの自然史、動物、恐竜展示など、子どもの学習と興味を引く展示が充実。12月は冬休みプログラムを実施することもあります。",
+      "date": "12月通年（確認推奨）",
+      "place": "Padre Burgos Avenue, Ermita, Manila",
+      "link": "https://www.nationalmuseum.gov.ph",
+      "free": false
     },
     {
-      "title": "マニラ湾サンセット・ビーチアクティビティ",
-      "description": "マニラ湾の水上公園でジェットスキーやバナナボート、シュノーケリング体験。12月は過ごしやすい気候で家族向けアクティビティに最適。",
-      "date": "12月初旬～下旬",
-      "place": "Manila Bay Water Sports, South Harbor, Port Area, Manila",
+      "title": "ロビンソンズ・ガーデン・クリスマスマーケット",
+      "description": "クリスマスシーズン限定のマーケット。工芸品、おもちゃ、子ども向けワークショップが開催されます。家族向けの食事スタンドも多数あり。",
+      "date": "12月中旬〜25日",
+      "place": "Robinsons Place Manila, Ermita",
       "link": "",
-      "free": false
-    },
-    {
-      "title": "リサール公園でのピクニック＆屋外イベント",
-      "description": "マニラ最大級の公園。クリスマスシーズンに無料のアウトドアコンサートやキャロル会が開催。広大な芝生で子どもと家族ピクニック。",
-      "date": "12月中旬～下旬",
-      "place": "Rizal Park (Luneta Park), Padre Burgos Ave, Ermita, Manila",
-      "link": "https://www.tourism.gov.ph/destinations/regions/ncr",
       "free": true
     }
   ],
   "source": "Claude AI 生成",
   "sourceUrl": "",
-  "updatedAt": "2026-12-10T11:43:00.447Z"
+  "updatedAt": "2026-12-14T11:12:00.875Z"
 }

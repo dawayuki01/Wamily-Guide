@@ -1,47 +1,47 @@
 {
   "items": [
     {
-      "title": "ホノルル・シティ・ライツ（Honolulu City Lights）",
-      "description": "ダウンタウン・ホノルルが100万個以上のライトで装飾される期間限定イベント。家族向けのクリスマスパレード、音楽、フードブースなどが楽しめます。",
-      "date": "12月上旬〜下旬",
-      "place": "ダウンタウン・ホノルル、市庁舎周辺（ハワイ州ホノルル市）",
-      "link": "https://www.honolulucitylights.org",
+      "title": "ホノルル・シティ・ライツ",
+      "description": "ダウンタウン・ホノルルが美しいイルミネーションで彩られるクリスマスイベント。無料で楽しめ、パレード、音楽、サンタとの写真撮影など家族向けアクティビティが充実しています。",
+      "date": "12月初旬〜12月25日頃",
+      "place": "ダウンタウン・ホノルル、フォート・ストリート・モール周辺",
+      "link": "https://www.honolulu.gov/",
       "free": true
     },
     {
-      "title": "マノア滝トレッキング＆マノア・フォールズ・トレイル",
-      "description": "オアフ島の緑豊かなマノア渓谷でのハイキング。乳幼児はおんぶ紐で、幼児以上は歩行できます。熱帯雨林と滝の自然を体験できます。",
-      "date": "12月上旬〜下旬",
-      "place": "マノア・フォールズ・トレイル、ホノルル（3860 Manoa Rd, Honolulu, HI 96822）",
-      "link": "https://dlnr.hawaii.gov",
-      "free": true
-    },
-    {
-      "title": "ホノルル動物園クリスマス・イルミネーション",
-      "description": "ホノルル動物園がクリスマス装飾とライトアップされ、昼間の動物鑑賞と夜間のイルミネーション両方が楽しめます。子ども向けの特別プログラムもあります。",
-      "date": "12月上旬〜下旬",
-      "place": "ホノルル動物園（151 Kapahulu Ave, Honolulu, HI 96815）",
-      "link": "https://www.honoluluzoo.org",
+      "title": "ハナウマ湾でのシュノーケリング",
+      "description": "透明度の高い海でシュノーケリング体験。12月は水温が心地よく、カラフルな魚たちが観察できます。子ども向けの浅いエリアもあり、家族で安全に楽しめます。",
+      "date": "12月中旬〜下旬",
+      "place": "ハナウマ湾、ホノルル",
+      "link": "https://www.honolulugov.org/dpr/hanaumabaystatepark",
       "free": false
     },
     {
-      "title": "カイルアビーチ・シュノーケリング体験",
-      "description": "オアフ島で最も美しいビーチの一つ。穏やかな海での浅瀬シュノーケリング、砂遊び、家族向けのウォータースポーツが楽しめます。",
-      "date": "12月上旬〜下旬",
-      "place": "カイルアビーチ、カイルア（170 Sukumvit Rd, Kailua, HI 96734）",
-      "link": "https://hawaiistateparks.org",
+      "title": "カカアコ・パレット・タウン アートマーケット",
+      "description": "ローカルアーティストによる作品やハンドメイド雑貨が並ぶマーケット。12月は季節限定商品やクリスマスギフトが充実。子どもも楽しめるワークショップも開催されます。",
+      "date": "12月第一・第三日曜",
+      "place": "カカアコ地区、ホノルル",
+      "link": "",
       "free": true
     },
     {
-      "title": "ハワイ子ども博物館（Hawaii Children's Museum）冬の特別展示",
-      "description": "室内で楽しめる対話型展示。12月は冬季のテーマ展示やワークショップが開催され、乳幼児から小学生まで年齢別プログラムがあります。",
-      "date": "12月上旬〜下旬",
-      "place": "ハワイ子ども博物館、ホノルル（4303 Diamond Head Rd, Honolulu, HI 96816）",
-      "link": "https://www.hawaiichildrensmuseum.org",
+      "title": "ホノルル・ズー クリスマス・スペシャル",
+      "description": "動物園がクリスマスで装飾され、子ども向けの特別プログラムやトレーナー体験が行われます。乳幼児から小学生まで楽しめる教育的なアクティビティが豊富です。",
+      "date": "12月初旬〜下旬",
+      "place": "ホノルル・ズー、ワイキキ",
+      "link": "https://www.honoluluzoo.org/",
+      "free": false
+    },
+    {
+      "title": "ダイアモンドヘッド・ハイキング",
+      "description": "ハワイを代表する火山。12月の涼しい時期は子どもとのハイキングに最適。頂上からの絶景は家族にとって思い出になります。初心者向けのコースもあります。",
+      "date": "12月中旬〜下旬",
+      "place": "ダイアモンドヘッド、ホノルル",
+      "link": "https://dlnr.hawaii.gov/dsp/parks/oahu/diamond-head-state-monument/",
       "free": false
     }
   ],
   "source": "Claude AI 生成",
   "sourceUrl": "",
-  "updatedAt": "2026-12-10T11:43:19.767Z"
+  "updatedAt": "2026-12-14T11:12:18.673Z"
 }

@@ -2,46 +2,46 @@
   "items": [
     {
       "title": "クリスマス・ライト・アップ",
-      "description": "オーチャード通りがイルミネーションで彩られます。家族で夜間の散歩を楽しめ、クリスマスマーケットも開催。無料で楽しめます。",
-      "date": "12月上旬〜下旬",
-      "place": "オーチャード通り（Orchard Road）、シンガポール中心部",
+      "description": "オーチャード・ロードを中心にシンガポール全域がクリスマスデコレーションで装飾されます。きらびやかなイルミネーションと家族向けアクティビティが楽しめます。",
+      "date": "12月上旬～下旬",
+      "place": "オーチャード・ロード一帯、シンガポール各地",
       "link": "https://www.stb.gov.sg/",
       "free": true
     },
     {
-      "title": "マリーナ・ベイ・フロート・クリスマス・マーケット",
-      "description": "マリーナ・ベイ・エリアのクリスマスマーケット。フードスタンル、工芸品、子ども向けアクティビティが充実。夜景も美しい。",
-      "date": "12月上旬〜中旬",
-      "place": "マリーナ・ベイ（Marina Bay）周辺",
-      "link": "https://www.stb.gov.sg/",
+      "title": "サンタ・ランウェイ・パレード＆イベント",
+      "description": "オーチャード・ロードでサンタクロースをテーマにしたパレード開催。クリスマスツリーの点灯式やスペシャルパフォーマンスなど家族向け企画が充実しています。",
+      "date": "12月中旬～下旬",
+      "place": "オーチャード・ロード、オーチャード・セントラル周辺",
+      "link": "",
       "free": true
     },
     {
-      "title": "サンズ・チルドレンズ・ガーデン オリデイ・プログラム",
-      "description": "マリーナ・ベイ・サンズの屋上ガーデンで、クリスマスをテーマにした子ども向けワークショップや展示。植物学習も楽しめます。",
-      "date": "12月上旬〜中旬",
-      "place": "マリーナ・ベイ・サンズ（Marina Bay Sands），シンガポール",
-      "link": "https://www.marinabaysands.com/",
+      "title": "ユニバーサル・スタジオ・シンガポール クリスマス・スペシャル",
+      "description": "シーズナルショーやクリスマステーマのアトラクション装飾が登場。乳幼児から小学生まで楽しめるアトラクションが豊富で、特別イベントが開催されます。",
+      "date": "12月上旬～下旬",
+      "place": "セントーサ島、ユニバーサル・スタジオ・シンガポール",
+      "link": "https://www.universalstudiosingapore.com/",
       "free": false
     },
     {
-      "title": "EastCoast Park クリスマス・アクティビティ",
-      "description": "イーストコースト・パークでの屋外クリスマスイベント。サイクリング、ビーチアクティビティ、キッズゲーム、ホリデーマーケットが楽しめます。",
-      "date": "12月上旬〜下旬",
-      "place": "イーストコースト・パーク（East Coast Park）",
-      "link": "https://www.nparks.gov.sg/",
+      "title": "シンガポール・ボタニック・ガーデン クリスマス展示",
+      "description": "広大な庭園内にクリスマスデコレーションと季節の花々が展示されます。子どもが安全に遊べるスペースもあり、美しい自然の中でクリスマスを感じられます。",
+      "date": "12月上旬～下旬",
+      "place": "1 Cluny Road, シンガポール 259569",
+      "link": "https://www.sbg.org.sg/",
       "free": true
     },
     {
-      "title": "シンガポール動物園 サマー・シーズン・プログラム",
-      "description": "シンガポール動物園の夏季特別プログラム。クリスマスをテーマにした動物エンカウンター、フィーディングタイム、子ども向けワークショップ。",
-      "date": "12月上旬〜下旬",
-      "place": "シンガポール動物園（Singapore Zoo），80 Mandai Lake Road",
-      "link": "https://www.zoo.com.sg/",
-      "free": false
+      "title": "イースト・コースト・パーク ファミリー・ビーチ・アクティビティ",
+      "description": "シンガポール最大のビーチパークで砂遊びや水遊びが楽しめます。12月の気候は泳ぎやすく、家族でビーチアクティビティや自転車レンタルも利用できます。",
+      "date": "12月上旬～下旬",
+      "place": "East Coast Park Service Road, シンガポール 1696",
+      "link": "https://www.nparks.gov.sg/gardens-parks-and-nature/parks-and-nature-reserves/east-coast-park",
+      "free": true
     }
   ],
   "source": "Claude AI 生成",
   "sourceUrl": "",
-  "updatedAt": "2026-12-10T11:42:40.920Z"
+  "updatedAt": "2026-12-14T11:11:43.210Z"
 }
