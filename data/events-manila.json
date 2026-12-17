@@ -1,47 +1,47 @@
 {
   "items": [
     {
-      "title": "クリスマス・フェスティバル（マニラ各地）",
-      "description": "12月はフィリピンのクリスマスシーズン。ショッピングモール（SM モール・オブ・アジア、ロビンソンズなど）では大規模なクリスマスデコレーション、キャロル演奏、子ども向けアクティビティが開催されます。",
-      "date": "12月1日〜25日",
-      "place": "SM モール・オブ・アジア、ロビンソンズ・プレイスなど市内各地",
-      "link": "https://www.smdc.com",
+      "title": "クリスマス・フェスティバル（SM モール・オブ・アジア）",
+      "description": "フィリピン最大級のショッピングモールで開催されるクリスマスイベント。イルミネーション、キャラクターグリーティング、子ども向けワークショップが楽しめます。",
+      "date": "12月上旬〜25日",
+      "place": "SM モール・オブ・アジア（SM Mall of Asia）、パサイ市",
+      "link": "https://www.smmallofasia.com.ph",
       "free": true
     },
     {
-      "title": "リサール公園（Rizal Park）での屋外遊び・散策",
-      "description": "マニラ中心部の広大な緑地公園。遊び場、子ども向け乗り物、湖での風景が楽しめます。12月は気候も良好で、家族連れに最適な屋外アクティビティスポット。",
-      "date": "通年（12月は最適シーズン）",
-      "place": "Rizal Park, Manila, Ermita",
-      "link": "https://www.tripadvisor.com/Tourism-g317155-Manila_Calabarzon_Region_Calabarzon_Mimaropa.html",
-      "free": true
-    },
-    {
-      "title": "スターシティ（Star City）クリスマス・スペシャル",
-      "description": "フィリピン最大級の遊園地。12月はクリスマス装飾とイルミネーション、子ども向けアトラクションが充実。乳幼児向けライドも多数あります。",
-      "date": "12月1日〜31日",
-      "place": "Star City, Paranaque, Manila",
-      "link": "https://www.starcity.com.ph",
-      "free": false
-    },
-    {
-      "title": "国立子ども博物館（National Museum of the Philippines - Natural History）",
-      "description": "フィリピンの自然史、動物、恐竜展示など、子どもの学習と興味を引く展示が充実。12月は冬休みプログラムを実施することもあります。",
-      "date": "12月通年（確認推奨）",
-      "place": "Padre Burgos Avenue, Ermita, Manila",
-      "link": "https://www.nationalmuseum.gov.ph",
-      "free": false
-    },
-    {
-      "title": "ロビンソンズ・ガーデン・クリスマスマーケット",
-      "description": "クリスマスシーズン限定のマーケット。工芸品、おもちゃ、子ども向けワークショップが開催されます。家族向けの食事スタンドも多数あり。",
-      "date": "12月中旬〜25日",
-      "place": "Robinsons Place Manila, Ermita",
+      "title": "パグラロ（Paglaraw）- クリスマス・マーケット",
+      "description": "フィリピン伝統工芸品やクリスマスグッズが並ぶマーケット。手作り雑貨やローカルフードが充実。家族向けワークショップも開催されます。",
+      "date": "12月中旬〜下旬",
+      "place": "マカティ・シティ（Makati City）各所",
       "link": "",
       "free": true
+    },
+    {
+      "title": "フィリピン国立自然史博物館（NMNH）・冬休み特別プログラム",
+      "description": "恐竜化石やフィリピンの自然について学べる博物館。12月の冬休み期間中は子ども向けワークショップや体験学習が充実。",
+      "date": "12月中旬〜1月初旬",
+      "place": "フィリピン国立自然史博物館、エルミタ地区",
+      "link": "https://www.nmnh.org.ph",
+      "free": false
+    },
+    {
+      "title": "タガイタイ・サマーキャンプ（屋外アクティビティ）",
+      "description": "マニラから1時間のリゾート地で開催される子ども向け体験プログラム。乗馬、果狩り、自然散策など季節のアウトドア活動が楽しめます。",
+      "date": "12月上旬〜下旬（通年開催）",
+      "place": "タガイタイ（Tagaytay）",
+      "link": "https://www.tourism.gov.ph",
+      "free": false
+    },
+    {
+      "title": "フィリピン・チルドレンズ・ミュージアム・フェスティバル",
+      "description": "子ども専門美術館による年末イベント。対話型展示、工作ワークショップ、子ども向けパフォーマンスなどが開催されます。",
+      "date": "12月中旬〜下旬",
+      "place": "フィリピン・チルドレンズ・ミュージアム、メトロマニラ",
+      "link": "https://www.childrensmuseum.org.ph",
+      "free": false
     }
   ],
   "source": "Claude AI 生成",
   "sourceUrl": "",
-  "updatedAt": "2026-12-14T11:12:00.875Z"
+  "updatedAt": "2026-12-17T03:39:28.111Z"
 }

@@ -2,46 +2,46 @@
   "items": [
     {
       "title": "グリフィス天文台のホリデーライトアップ",
-      "description": "グリフィス天文台周辺がクリスマスイルミネーションで彩られます。天文台の展示も楽しめ、ロサンゼルスの夜景とライトアップのコントラストが美しい無料スポット。",
-      "date": "12月初旬～1月初旬",
-      "place": "グリフィス天文台（Griffith Observatory）、2800 E Observatory Rd, Los Angeles, CA 90027",
+      "description": "グリフィス天文台がクリスマスシーズンに特別ライトアップされます。夜間の屋外散策で、ロサンゼルスの夜景とともに季節の装飾を楽しめます。乳幼児から小学生まで対応。",
+      "date": "12月上旬〜1月上旬",
+      "place": "グリフィス天文台（Griffith Observatory）、4800 E Observatory Rd, Los Angeles, CA 90027",
       "link": "https://www.griffithobservatory.org/",
       "free": true
     },
     {
-      "title": "ザ・グローブ・アット・パシフィック・パーク クリスマスマーケット",
-      "description": "パシフィック・パークの遊園地がホリデー仕様に装飾されます。サンタクロースとの写真撮影、キャロルライブ、子ども向けの乗り物などが楽しめます。",
-      "date": "12月初旬～12月25日",
-      "place": "パシフィック・パーク（Pacific Park）、Santa Monica Pier, Santa Monica, CA 90401",
-      "link": "https://www.pacpark.com/",
-      "free": false
-    },
-    {
-      "title": "LAのビーチでのアウトドア遊び＆ホリデー装飾",
-      "description": "サンタモニカやベニスビーチはクリスマス時期に装飾されます。温暖な12月のビーチで砂遊び、波遊び、サイクリング、屋外散策が無料で楽しめます。",
-      "date": "12月全期間",
-      "place": "サンタモニカビーチ（Santa Monica Beach）、Santa Monica, CA 90401",
-      "link": "https://www.santamonica.com/",
+      "title": "サンタモニカ・ピアのホリデーマーケット",
+      "description": "サンタモニカピアで開催されるクリスマスマーケット。工芸品、ギフト、フードが集まり、ライトアップされた雰囲気を楽しめます。家族向けの屋外アクティビティとして最適です。",
+      "date": "12月上旬〜12月下旬",
+      "place": "サンタモニカ・ピア（Santa Monica Pier）、 Santa Monica, CA 90401",
+      "link": "https://www.santamonicapier.com/",
       "free": true
     },
     {
-      "title": "LAチルドレンズミュージアムのホリデースペシャル",
-      "description": "子ども向け博物館が季節限定プログラムでホリデー工作やテーマ展示を開催。乳幼児～小学生向けの対話的な学習体験が楽しめます。",
-      "date": "12月初旬～12月末",
-      "place": "LAチルドレンズミュージアム（LA Children's Museum）、 Los Angeles, CA",
-      "link": "https://www.lachildrensmuseum.org/",
+      "title": "ロサンゼルス自然史博物館のホリデースペシャル",
+      "description": "子ども向けの特別展示やワークショップが開催されます。恐竜や自然に関する学習とホリデーアクティビティを組み合わせた体験が楽しめます。",
+      "date": "12月中旬〜12月下旬",
+      "place": "ロサンゼルス自然史博物館（Natural History Museum of Los Angeles County）、900 Exposition Blvd, Los Angeles, CA 90007",
+      "link": "https://www.nhm.org/",
       "free": false
     },
     {
-      "title": "ハンティントンライブラリー クリスマスホリデーツアー",
-      "description": "美しい庭園と美術館がホリデー装飾されます。クリスマス関連の展示、ガイド付きツアー、家族向けイベントが開催。建築と庭園の美しさを楽しめます。",
-      "date": "12月初旬～12月末",
-      "place": "ハンティントンライブラリー（The Huntington Library, Art Museum, and Botanical Gardens）、1151 Oxford Rd, San Marino, CA 91108",
-      "link": "https://www.huntingtonlibrary.org/",
+      "title": "ユニバーサル・スタジオ・ハリウッドのホリデー・セレブレーション",
+      "description": "ユニバーサル・スタジオがクリスマスシーズンに特別装飾、限定ショー、ホリデーアトラクションを展開。乳幼児から楽しめるアクティビティが充実しています。",
+      "date": "12月初旬〜1月上旬",
+      "place": "ユニバーサル・スタジオ・ハリウッド（Universal Studios Hollywood）、100 Universal City Plaza, Universal City, CA 91608",
+      "link": "https://www.universalstudios.com/",
       "free": false
+    },
+    {
+      "title": "ロサンゼルス・パブリック・ライブラリのクリスマス・ストーリータイム",
+      "description": "主要図書館でクリスマステーマのストーリータイムが開催されます。乳幼児向けの無料プログラムで、季節の読書イベントを楽しめます。",
+      "date": "12月中旬〜12月下旬",
+      "place": "ロサンゼルス・パブリック・ライブラリ（Los Angeles Public Library）、630 W 5th St, Los Angeles, CA 90071",
+      "link": "https://www.lapl.org/",
+      "free": true
     }
   ],
   "source": "Claude AI 生成",
   "sourceUrl": "",
-  "updatedAt": "2026-12-14T11:12:09.238Z"
+  "updatedAt": "2026-12-17T03:39:37.636Z"
 }

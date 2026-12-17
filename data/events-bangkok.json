@@ -2,46 +2,46 @@
   "items": [
     {
       "title": "バンコク・クリスマス・マーケット",
-      "description": "セントラルワールド周辺で開催される大規模なクリスマスマーケット。クラフト品、おもちゃ、食べ物屋台が並び、子どもたちが楽しめる。イルミネーションやクリスマスデコレーションも美しい。",
-      "date": "12月初旬〜下旬",
-      "place": "セントラルワールド（Central World）、Siam Paragon周辺",
-      "link": "https://www.bangkoktourist.com/",
-      "free": true
-    },
-    {
-      "title": "サイアム・パラゴン・クリスマスアイススケート",
-      "description": "サイアム・パラゴン内に設営される期間限定アイススケートリンク。家族向けに初心者レッスンも提供。子どもから大人まで冬の体験ができる人気アクティビティ。",
-      "date": "12月初旬〜1月初旬",
-      "place": "Siam Paragon (ナショナルスタジアム駅近く)",
-      "link": "https://www.siamparagon.com/",
+      "description": "セントラルワールドなど大型ショッピングモールで開催されるクリスマスマーケット。クリスマスデコレーション、子ども向けアクティビティ、クラフト体験が充実しています。",
+      "date": "12月上旬〜下旬",
+      "place": "セントラルワールド（Central World）、BTSチットロム駅",
+      "link": "https://www.centralworld.co.th",
       "free": false
     },
     {
-      "title": "オーキッド・ガーデン・フェスティバル",
-      "description": "ノンタブリー県のラッチャフィップ公園で開催される蘭花展示会。タイの国花・蘭の美しさを学べる。屋外でのんびり散策でき、子連れに最適。写真撮影スポットも豊富。",
-      "date": "12月中旬〜下旬",
-      "place": "Rajchaphiphat Park, Nonthaburi",
-      "link": "https://www.bangkoktourist.com/",
-      "free": true
-    },
-    {
-      "title": "サファリワールド・バンコク",
-      "description": "オープンエアのサファリドライブで野生動物を観察。ジラフセンターでキリンに餌やり体験も可能。12月は気候が涼しく動物たちも活動的で、子どもたちに最高の自然体験。",
-      "date": "12月通年営業（特に中旬以降が快適）",
-      "place": "Safari World, Minburi District, Bangkok",
-      "link": "https://www.safariworld.com/",
+      "title": "サイアム・パラゴン水族館の季節プログラム",
+      "description": "東南アジア最大級の水族館。12月は子ども向けクリスマス特別プログラムやタッチプール体験が開催。サンゴ礁エリアなど見どころが多いです。",
+      "date": "12月通年",
+      "place": "Siam Paragon Aquarium、BTSサイアム駅（BTS National Stadium駅）",
+      "link": "https://www.siamparagon.com/en/aquarium",
       "free": false
     },
     {
-      "title": "キッザニア・バンコク・クリスマススペシャル",
-      "description": "子どもたちが実際の仕事を体験できる施設。12月はクリスマス特別プログラム・デコレーション・限定アクティビティが実施。乳幼児向け施設も充実。",
-      "date": "12月初旬〜下旬",
-      "place": "EmQuartier, Phrom Phong, Bangkok",
-      "link": "https://www.kidzania.com/th/en",
+      "title": "チャトゥチャック・ウィークエンド・マーケット",
+      "description": "世界最大級の週末市場。毎週末開催。子ども向けおもちゃ、衣類、地元スナックが豊富。朝早く訪問がおすすめ（混雑・気温対策）。",
+      "date": "12月毎週土日",
+      "place": "チャトゥチャック・マーケット、BTSモーチット駅",
+      "link": "https://www.chatuchakmarket.com",
+      "free": true
+    },
+    {
+      "title": "ルンピニ公園での朝のアクティビティ",
+      "description": "バンコク市内の広大な公園。12月は涼しく朝の散策に最適。子ども向け遊具、湖でのボート乗車、野生トカゲ観察。地元家族と交流できます。",
+      "date": "12月通年（毎朝）",
+      "place": "ルンピニ公園（Lumpini Park）、BTSシーロム駅",
+      "link": "https://www.lumpinipark.info",
+      "free": true
+    },
+    {
+      "title": "サイアム・ソマック（子ども向け博物館）の季節展示",
+      "description": "知育施設でクリスマス・年末年始テーマの特別展示やワークショップが開催。科学実験、ハンズオン体験で子どもの探究心を刺激します。",
+      "date": "12月上旬〜中旬",
+      "place": "Siam Soma（キングモンクット工科大学内）、BTS沿線北部",
+      "link": "",
       "free": false
     }
   ],
   "source": "Claude AI 生成",
   "sourceUrl": "",
-  "updatedAt": "2026-12-10T11:42:50.896Z"
+  "updatedAt": "2026-12-17T03:39:19.216Z"
 }
