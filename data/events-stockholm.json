@@ -2,46 +2,46 @@
   "items": [
     {
       "title": "クリスマスマーケット（ガムラスタン）",
-      "description": "ストックホルム旧市街で開催される伝統的なクリスマスマーケット。クリスマスデコレーション、手工芸品、温かい飲み物が楽しめ、子どもたちはメリーゴーランドやペッパーカーカ屋台を楽しめます。",
-      "date": "12月上旬〜下旬",
-      "place": "ガムラスタン（Gamla Stan）、Stortorget広場、Stockholm",
-      "link": "https://www.stockholm.se/en/",
-      "free": false
-    },
-    {
-      "title": "スケートリンク体験（Kungsträdgården）",
-      "description": "王立庭園内のクリスマススケートリンクでスケートが楽しめます。屋外での冬のアクティビティで、小学生から楽しめ、子ども向けの滑り方指導も利用可能です。",
-      "date": "12月上旬〜1月中旬",
-      "place": "Kungsträdgården（王立庭園）、Norrmalm、Stockholm",
-      "link": "https://www.stockholm.se/en/visitor/things-to-do/christmas-at-kungstradgarden/",
-      "free": false
-    },
-    {
-      "title": "スウェーデン自然博物館のクリスマス企画",
-      "description": "スウェーデン自然博物館で開催される子ども向けクリスマス特別展示やワークショップ。恐竜や動物に関する展示が充実し、乳幼児から小学生まで幅広い年齢層が楽しめます。",
-      "date": "12月初旬〜中旬",
-      "place": "Naturhistoriska riksmuseet、Frescativägen 40、Stockholm",
-      "link": "https://www.nrm.se/en.html",
-      "free": false
-    },
-    {
-      "title": "クリスマスデコレーション散策（無料）",
-      "description": "ストックホルム市内のクリスマスデコレーション巡り。通りや公園、商業施設の豪華な装飾を無料で鑑賞できます。家族で散歩しながら、冬の季節の美しさを満喫できます。",
-      "date": "12月初旬〜下旬",
-      "place": "ストックホルム市内各所（Norrmalm、Södermalm、Gamla Stanなど）",
-      "link": "",
+      "description": "ストックホルム旧市街の歴史的広場で開催される伝統的なクリスマスマーケット。クリスマスツリー、工芸品、スウェーデン風のお菓子やホットチョコレートが楽しめます。",
+      "date": "12月上旬～12月下旬",
+      "place": "Gamla Stan（旧市街）、Stortorget広場",
+      "link": "https://www.stockholm.com/en/",
       "free": true
     },
     {
-      "title": "Skansen屋外博物館のクリスマス企画",
-      "description": "北欧最大の屋外博物館での伝統的なクリスマスイベント。サンタの家訪問、動物との触れ合い、スウェーデン伝統のクリスマス文化体験が可能。乳幼児も楽しめる屋外施設です。",
-      "date": "12月初旬〜下旬",
-      "place": "Skansen、Djurgårdsslätten 49-51、Stockholm",
+      "title": "スカンセン野外博物館のクリスマス",
+      "description": "北欧最大の野外博物館がクリスマス仕様に。歴史的建物の装飾、動物園、クリスマス関連のワークショップやスウェーデン伝統のお祝いなど家族向けプログラム満載。",
+      "date": "12月初旬～12月下旬",
+      "place": "Skansen, Djurgårdsvägen 49-51, 115 21 Stockholm",
       "link": "https://www.skansen.se/en",
+      "free": false
+    },
+    {
+      "title": "ストックホルムのスケートリンク（屋外アイススケート）",
+      "description": "市内中心部のスケートパーク・ノルマルムやラッドフッラウゲン湖での屋外スケート。初心者向けのレッスンも利用可能。北欧の冬を体験する最高のアクティビティ。",
+      "date": "12月中旬～1月下旬（天候・気温による）",
+      "place": "Kungsträdgården（国王の庭）スケートリンク、Norrmalm",
+      "link": "https://www.stockholm.com/en/",
+      "free": false
+    },
+    {
+      "title": "スウェーデン王立歌劇場のクリスマス公演",
+      "description": "子ども向けのクリスマス演劇やバレエ公演。伝統的なスウェーデンのクリスマス物語が舞台化され、家族で楽しめる作品が上演されます。",
+      "date": "12月初旬～12月下旬",
+      "place": "Operahuset, Jakobs Torg, 102 22 Stockholm",
+      "link": "https://www.operan.se/en",
+      "free": false
+    },
+    {
+      "title": "ノーベル博物館の特別展示",
+      "description": "子ども向けのインタラクティブ展示やゲーム形式で科学を学べるプログラム。冬休み特別ワークショップで実験や発見を体験できます。",
+      "date": "12月中旬～12月下旬",
+      "place": "Nobelmuseet, Stortorget 2, 111 29 Stockholm",
+      "link": "https://www.nobelprize.org/museum/",
       "free": false
     }
   ],
   "source": "Claude AI 生成",
   "sourceUrl": "",
-  "updatedAt": "2026-12-17T03:39:00.211Z"
+  "updatedAt": "2026-12-21T02:50:31.412Z"
 }

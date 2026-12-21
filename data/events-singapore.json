@@ -1,47 +1,47 @@
 {
   "items": [
     {
-      "title": "クリスマス・ライト・アップ",
-      "description": "オーチャード通りがイルミネーションで彩られるシンガポール最大のクリスマスイベント。歩行者天国でショッピングやグルメが楽しめ、家族連れに人気です。",
+      "title": "クリスマス・ライトアップ（オーチャード・ロード）",
+      "description": "シンガポール最大のショッピング街が幻想的なイルミネーションで彩られます。家族連れで楽しめるクリスマスの装飾とライトショーが特徴。子どもたちに人気のスポットです。",
       "date": "12月上旬〜下旬",
-      "place": "オーチャード通り（Orchard Road）、シンガポール中心部",
-      "link": "https://www.stb.gov.sg/content/stb/en/homepage.html",
+      "place": "オーチャード・ロード（Orchard Road）、シンガポール中心部",
+      "link": "https://www.stb.gov.sg/",
       "free": true
     },
     {
-      "title": "ユニバーサル・スタジオ・シンガポール クリスマス・フェスティバル",
-      "description": "特別なクリスマス装飾とアトラクション、キャラクターグリーティングが開催される。乳幼児向けエリアもあり、家族全員で楽しめます。",
-      "date": "12月初旬〜下旬",
-      "place": "セントーサ島 ユニバーサル・スタジオ・シンガポール",
+      "title": "シンガポール・ボタニック・ガーデンのクリスマス展示",
+      "description": "世界遺産の庭園で、クリスマス期間限定の花や装飾展示が開催されます。広大な庭園で子どもが走り回れ、自然とクリスマスの雰囲気を同時に楽しめます。",
+      "date": "12月中旬〜下旬",
+      "place": "Singapore Botanic Gardens, 1 Cluny Road, Singapore 259569",
+      "link": "https://www.sbg.org.sg/",
+      "free": true
+    },
+    {
+      "title": "ユニバーサル・スタジオ・シンガポール「クリスマス・フェスティバル」",
+      "description": "テーマパークがクリスマス仕様にデコレーション。限定ショー、イルミネーション、クリスマス限定グルメが楽しめます。子ども向けアトラクションも多数あり、家族で丸一日楽しめます。",
+      "date": "12月上旬〜下旬",
+      "place": "Universal Studios Singapore, 8 Sentosa Gateway, Sentosa Island",
       "link": "https://www.universalstudiosingapore.com/",
       "free": false
     },
     {
-      "title": "シンガポール・ボタニック・ガーデン クリスマス・ウォーク",
-      "description": "広大なガーデンがクリスマスデコレーションで飾られ、季節の花々を鑑賞できます。屋外での散策は子どもにも最適で、カフェも充実しています。",
-      "date": "12月初旬〜下旬",
-      "place": "シンガポール・ボタニック・ガーデン（1 Cluny Road）",
-      "link": "https://www.sbg.org.sg/",
+      "title": "ナイト・サファリ「クリスマス・ナイト・サファリ」",
+      "description": "世界初の夜行動物園が、クリスマスシーズンに特別ライトアップと限定ショーを開催。乳幼児から小学生まで楽しめる、シンガポール独特のクリスマス体験です。",
+      "date": "12月上旬〜下旬",
+      "place": "Night Safari, 80 Mandai Lake Road, Singapore 729826",
+      "link": "https://www.nightsafari.com.sg/",
       "free": false
     },
     {
-      "title": "マーライオン・パーク周辺 ベイエリア・クリスマス・マーケット",
-      "description": "マリーナ・ベイ周辺で開催されるクリスマスマーケット。ギフト販売、フードスタル、家族向けアクティビティが充実しています。",
-      "date": "12月初旬〜中旬",
-      "place": "マリーナ・ベイ周辺（Marina Bay Area）",
-      "link": "",
-      "free": true
-    },
-    {
-      "title": "シンガポール・シーアクアリウム クリスマス・スペシャル",
-      "description": "水族館がホリデーテーマでデコレーション。子ども向けプログラムやインタラクティブ展示が充実。セントーサ島の自然を楽しみながら海洋生物を学べます。",
-      "date": "12月初旬〜下旬",
-      "place": "セントーサ島 シンガポール・シーアクアリウム",
-      "link": "https://www.rwsentosa.com/en/attractions/sea-aquarium",
+      "title": "セントーサ・ビーチでの屋外ウォータースポーツ体験",
+      "description": "シンガポールの温暖な12月の気候を活かし、ビーチでの子ども向けウォータースポーツ（パドルボード、シュノーケリング体験など）が開催。家族で海を楽しむ屋外アクティビティです。",
+      "date": "12月上旬〜下旬",
+      "place": "Sentosa Island - Palawan Beach, 50 The Esplanade, Sentosa",
+      "link": "https://www.sentosa.com.sg/",
       "free": false
     }
   ],
   "source": "Claude AI 生成",
   "sourceUrl": "",
-  "updatedAt": "2026-12-17T03:39:09.256Z"
+  "updatedAt": "2026-12-21T02:50:40.964Z"
 }
