@@ -2,46 +2,46 @@
   "items": [
     {
       "title": "グリフィス天文台のホリデーライトアップ",
-      "description": "12月のグリフィス天文台は美しいクリスマスデコレーションで彩られます。天文台の見学と夜景を楽しむ家族向けの人気スポット。子どもも大喜びの冬のイベント。",
+      "description": "グリフィス天文台周辺がクリスマスシーズンにライトアップされ、天文台の展示と合わせて家族で楽しめます。夜景とイルミネーションが美しく、子どもたちも喜びます。",
       "date": "12月上旬〜下旬",
-      "place": "グリフィス天文台（Griffith Observatory）、2800 E Observatory Rd, Los Angeles, CA 90027",
+      "place": "グリフィス天文台（Griffith Observatory）、Los Angeles, CA 90027",
       "link": "https://www.griffithobservatory.org/",
       "free": true
     },
     {
-      "title": "ハンティントン・ライブラリーのホリデー展示",
-      "description": "世界的な美術館・図書館で、12月に恒例のクリスマス装飾と特別展示が開催。美しい庭園もあり、子連れに優しい施設。家族で文化と季節を体験できます。",
-      "date": "12月上旬〜中旬",
-      "place": "ハンティントン・ライブラリー（The Huntington Library）、1151 Oxford Rd, San Marino, CA 91108",
-      "link": "https://www.huntington.org/",
-      "free": false
-    },
-    {
-      "title": "サンタモニカ桟橋のホリデーアクティビティ",
-      "description": "サンタモニカピアのクリスマス装飾とアトラクション。メリーゴーラウンド、観覧車などで楽しめます。ビーチと共に冬の屋外レジャーを満喫できます。",
+      "title": "サンタモニカ桟橋のクリスマスイベント",
+      "description": "サンタモニカ桟橋がクリスマスデコレーション、メリーゴーラウンド、ライブミュージック、屋台などで彩られます。海辺での季節イベントで、家族向けのアクティビティが豊富です。",
       "date": "12月上旬〜下旬",
-      "place": "サンタモニカピア（Santa Monica Pier）、200 Santa Monica Pier, Santa Monica, CA 90401",
-      "link": "https://www.santamonicapier.com/",
+      "place": "サンタモニカ桟橋（Santa Monica Pier）、Santa Monica, CA 90401",
+      "link": "https://www.santamonicapier.org/",
       "free": true
     },
     {
-      "title": "ロサンゼルス動物園のホリデー・プログラム",
-      "description": "12月の動物園は特別なクリスマスプログラムを実施。動物たちの様子を観察しながら、園内のホリデーデコレーションを楽しめます。子ども向けの教育プログラムも充実。",
+      "title": "ロサンゼルス動物園のクリスマスキャロル",
+      "description": "LAZOOでクリスマスシーズンの特別プログラムが開催。ホリデーデコレーション、キャロル、子ども向けアクティビティなど季節限定の楽しみが満載です。",
       "date": "12月上旬〜下旬",
-      "place": "ロサンゼルス動物園（Los Angeles Zoo）、5333 Zoo Dr, Los Angeles, CA 90027",
+      "place": "ロサンゼルス動物園（LA Zoo）、5333 Zoo Drive, Los Angeles, CA 90027",
       "link": "https://www.lazoo.org/",
       "free": false
     },
     {
-      "title": "ロングビーチのアイススケート場",
-      "description": "12月はロングビーチ付近に季節限定のアイススケートリンクがオープン。暖かいロサンゼルスで冬の体験ができます。初心者用スケート靴も用意。",
-      "date": "12月中旬〜下旬",
-      "place": "アイススケート場（季節限定）、Long Beach, CA",
-      "link": "",
+      "title": "ハンティントン図書館のクリスマス展示",
+      "description": "ハンティントン図書館の庭園がホリデーデコレーションで飾られ、特別展示やクリスマスコンサートが開催されます。美しい庭園と文化施設を家族で楽しめます。",
+      "date": "12月上旬〜下旬",
+      "place": "ハンティントン図書館（The Huntington Library）、1151 Oxford Road, San Marino, CA 91108",
+      "link": "https://www.huntington.org/",
       "free": false
+    },
+    {
+      "title": "グリーンウッド墓地のホリデーウォーク",
+      "description": "オルテガ公園周辺でクリスマスシーズンの屋外ウォーキングツアーやファミリー向けイベント。自然の中でのアウトドアアクティビティで、ロサンゼルスの季節を感じられます。",
+      "date": "12月中旬〜下旬",
+      "place": "オルテガ公園（Ortega Park）周辺、Los Angeles, CA",
+      "link": "",
+      "free": true
     }
   ],
   "source": "Claude AI 生成",
   "sourceUrl": "",
-  "updatedAt": "2026-12-21T02:51:08.971Z"
+  "updatedAt": "2026-12-24T03:50:25.041Z"
 }

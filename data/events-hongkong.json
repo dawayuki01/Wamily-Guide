@@ -2,46 +2,46 @@
   "items": [
     {
       "title": "香港ウィンターフェスティバル（Hong Kong Winter Festival）",
-      "description": "ビクトリアパーク周辺で開催される冬のお祭り。クリスマスデコレーション、子ども向けゲーム、ライトアップが楽しめます。家族向けのエンターテイメントとクリスマスマーケットが充実しています。",
+      "description": "ビクトリアパークで開催される冬の祭典。クリスマスデコレーション、子ども向けアクティビティ、ライトアップが楽しめます。家族連れに人気のイベントです。",
       "date": "12月上旬〜下旬",
-      "place": "ビクトリアパーク（Victoria Park）、銅鑼灣（Causeway Bay）",
-      "link": "https://www.discoverhongkong.com/jp/",
+      "place": "ビクトリアパーク（Victoria Park）、銅鑼灣",
+      "link": "https://www.discoverhongkong.com/",
       "free": true
     },
     {
-      "title": "スターフェリー・ハーバークルーズ（Star Ferry Harbour Cruise）",
-      "description": "ビクトリア湾を横断するクラシックなフェリー体験。乳幼児から小学生まで楽しめる屋外アクティビティ。香港の象徴的なスカイラインを水上から眺められます。",
-      "date": "12月通年（季節限定なし）",
-      "place": "スターフェリー乗り場、セントラル〜尖沙咀（Central to Tsim Sha Tsui）",
+      "title": "スターフェリー クリスマス乗船体験",
+      "description": "クリスマスデコレーションされたスターフェリーで海上クルーズ。ビクトリアハーバーの景色を楽しみながら、子どもも大人も思い出に残る体験ができます。",
+      "date": "12月全期間",
+      "place": "スターフェリー乗り場、セントラル〜尖沙咀",
       "link": "https://www.starferry.com.hk/",
       "free": false
     },
     {
-      "title": "香港文化博物館・クリスマス子ども向けワークショップ",
-      "description": "12月に開催される子ども向けの特別プログラム。クラフト制作やインタラクティブな展示で、香港の文化と冬の季節行事を学べます。",
-      "date": "12月中旬〜下旬",
-      "place": "香港文化博物館（Hong Kong Heritage Museum）、沙田（Sha Tin）",
-      "link": "https://www.heritagemuseum.gov.hk/",
-      "free": false
-    },
-    {
-      "title": "スターライト・キャロル・イン・セントラル（Starlight Carol in Central）",
-      "description": "セントラル地区のビルの外壁に映し出されるクリスマスライトショー。毎晩点灯される無料のイルミネーションイベント。子どもと一緒に街を散歩しながら鑑賞できます。",
-      "date": "12月上旬〜下旬",
-      "place": "セントラル（Central）各地、香港島中心部",
-      "link": "",
+      "title": "香港植物園 冬の散策＆スイレンの季節",
+      "description": "広大な庭園で季節の花々を鑑賞。冬場でも緑豊かで、子どもは自然の中を安全に散策できます。無料で楽しめるファミリースポットです。",
+      "date": "12月全期間",
+      "place": "香港植物園（Hong Kong Botanical Garden）、セントラル",
+      "link": "https://www.lcsd.gov.hk/en/parks/hkbg/",
       "free": true
     },
     {
-      "title": "スタンレービーチ・ファミリーアクティビティ",
-      "description": "香港島南部のビーチ。12月は水温が低めながら、ビーチウォークや砂遊びが楽しめる屋外スポット。周辺にレストランも充実しており、家族向けです。",
-      "date": "12月通年（季節限定なし）",
-      "place": "スタンレービーチ（Stanley Beach）、香港島南部",
-      "link": "https://www.discoverhongkong.com/jp/",
+      "title": "スターハウス クリスマスマーケット＆工作教室",
+      "description": "子ども向けクリスマス工作ワークショップやインタラクティブな展示。家族で楽しめる施設で、クリスマスシーズンの特別プログラムが充実しています。",
+      "date": "12月中旬〜下旬",
+      "place": "スターハウス（The Star House）、尖沙咀",
+      "link": "https://www.thestarhouse.com.hk/",
+      "free": false
+    },
+    {
+      "title": "スタンレービーチ 屋外遊び＆クリスマスイベント",
+      "description": "香港南部の美しいビーチ。12月は水温も穏やか。クリスマスデコレーション施設があり、子どもが遊べるアクティビティエリアとして最適です。",
+      "date": "12月全期間",
+      "place": "スタンレービーチ（Stanley Beach）、スタンレー",
+      "link": "https://www.discoverhongkong.com/",
       "free": true
     }
   ],
   "source": "Claude AI 生成",
   "sourceUrl": "",
-  "updatedAt": "2026-12-21T02:51:37.050Z"
+  "updatedAt": "2026-12-24T03:50:52.991Z"
 }

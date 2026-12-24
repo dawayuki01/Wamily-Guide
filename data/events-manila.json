@@ -1,47 +1,47 @@
 {
   "items": [
     {
-      "title": "クリスマス・フェスティバル（マニラ各地のショッピングモール）",
-      "description": "SMモール・アヤラモールなど大型商業施設がクリスマスデコレーション、キャロル演奏、サンタクロース撮影会で賑わう。子ども向けワークショップや遊具エリアも充実。",
+      "title": "クリスマス・ライティング・フェスティバル（Ayala、SM、Robinsons等のショッピングモール）",
+      "description": "マニラの大型ショッピングモールが豪華なクリスマスデコレーションとイルミネーションで彩られます。子ども向けのキャラクターグリーティング、ライブパフォーマンス、ショー等も開催されます。",
+      "date": "12月上旬〜下旬",
+      "place": "Ayala Center Manila、SM City Manila、Robinsons Place Manila等",
+      "link": "https://www.ayalacenter.com.ph",
+      "free": true
+    },
+    {
+      "title": "パスクアル・ラブォン・フェスティバル（Paskal Laben Festival）",
+      "description": "パコ地区の伝統的なクリスマス祭り。地元の文化、フードスタール、工芸品の露店が出展。家族向けのエンターテイメントとフィリピンの伝統的なクリスマス雰囲気を体験できます。",
+      "date": "12月中旬",
+      "place": "Paco Park、マニラ市内",
+      "link": "",
+      "free": true
+    },
+    {
+      "title": "スターシティ（Star City）クリスマス・ファミリー・フェスティバル",
+      "description": "フィリピン最大級のアミューズメントパークがクリスマス仕様に。子ども向けの乗り物、ゲーム、特別なクリスマスショーやアトラクションが家族向けに企画されています。",
       "date": "12月上旬〜25日",
-      "place": "SM Manila, Ayala Malls等 マニラ市内各地",
-      "link": "https://www.smmalls.com",
-      "free": true
-    },
-    {
-      "title": "マニラ湾サンセットツアー・水上アクティビティ",
-      "description": "パラワン島のアイランドホッピングやマニラ湾でのボートツアー。12月は乾季で気候が最良。シュノーケリングや浜辺での貝殻拾いなど子どもも楽しめる屋外アクティビティ。",
-      "date": "12月全期間（特に上旬〜中旬）",
-      "place": "マニラ湾、パラワン島周辺",
-      "link": "https://www.tourism.gov.ph",
+      "place": "Star City, Tambo, Parañaque, Metro Manila",
+      "link": "https://www.starcityphilippines.com",
       "free": false
     },
     {
-      "title": "ナショナルミュージアム・自然史博物館の特別子ども向けプログラム",
-      "description": "フィリピンの恐竜化石や動物標本の展示。12月のクリスマス期間に特別なガイドツアーやインタラクティブ展示プログラムを実施。乳幼児から小学生まで対応。",
-      "date": "12月全期間",
-      "place": "Rizal Park, Manila National Museum Complex",
-      "link": "https://www.nationalmuseum.gov.ph",
-      "free": true
-    },
-    {
-      "title": "マニラ動物園（Manila Zoo）冬休みスペシャルイベント",
-      "description": "フィリピンの野生動物を観察。12月の冬休み期間にクリスマステーマのエデュケーショナルツアーやフィーディングタイムの特別公開。子どもが動物との距離を近くで体験可能。",
-      "date": "12月中旬〜31日",
-      "place": "Rizal Park, Manila",
-      "link": "https://www.manilazooadventure.com",
+      "title": "フィリピン国立博物館クリスマス・ファミリー・ウィーク",
+      "description": "国立博物館で開催される子ども向けのワークショップ、ガイド付きツアー、文化体験プログラム。フィリピンの歴史と文化を家族で学べます。",
+      "date": "12月中旬〜下旬",
+      "place": "Philippine National Museum, Rizal Park, Manila",
+      "link": "https://nationalmuseum.gov.ph",
       "free": false
     },
     {
-      "title": "ファイエット・パーク（Paco Park）クリスマスコンサート",
-      "description": "歴史的な野外公園でクリスマスキャロルや家族向けコンサートを開催。12月下旬は特にプログラム充実。子連れで散策・ピクニック可能な無料イベント。",
-      "date": "12月中旬〜25日",
-      "place": "Paco Park, Roxas Blvd, Manila",
+      "title": "リサール公園（Rizal Park）ファミリー・アウトドア・アクティビティ",
+      "description": "マニラ市内最大の都市公園。自転車レンタル、広場での家族向けイベント、公園内の博物館訪問が楽しめます。クリスマスシーズンには特別なデコレーションと家族向け催し物が開催されます。",
+      "date": "12月通年",
+      "place": "Rizal Park (Luneta), Manila",
       "link": "https://www.tourism.gov.ph",
       "free": true
     }
   ],
   "source": "Claude AI 生成",
   "sourceUrl": "",
-  "updatedAt": "2026-12-21T02:51:01.313Z"
+  "updatedAt": "2026-12-24T03:50:16.071Z"
 }

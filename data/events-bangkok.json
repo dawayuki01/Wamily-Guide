@@ -1,47 +1,47 @@
 {
   "items": [
     {
-      "title": "バンコク・クリスマス・マーケット",
-      "description": "セントラルワールドなど大型ショッピングモールで開催されるクリスマスマーケット。クリスマスデコレーション、子ども向けアクティビティ、クラフト体験が充実しています。",
-      "date": "12月上旬〜下旬",
-      "place": "セントラルワールド（Central World）、BTSチットロム駅",
-      "link": "https://www.centralworld.co.th",
-      "free": false
-    },
-    {
-      "title": "サイアム・パラゴン水族館の季節プログラム",
-      "description": "東南アジア最大級の水族館。12月は子ども向けクリスマス特別プログラムやタッチプール体験が開催。サンゴ礁エリアなど見どころが多いです。",
-      "date": "12月通年",
-      "place": "Siam Paragon Aquarium、BTSサイアム駅（BTS National Stadium駅）",
-      "link": "https://www.siamparagon.com/en/aquarium",
-      "free": false
-    },
-    {
-      "title": "チャトゥチャック・ウィークエンド・マーケット",
-      "description": "世界最大級の週末市場。毎週末開催。子ども向けおもちゃ、衣類、地元スナックが豊富。朝早く訪問がおすすめ（混雑・気温対策）。",
-      "date": "12月毎週土日",
-      "place": "チャトゥチャック・マーケット、BTSモーチット駅",
-      "link": "https://www.chatuchakmarket.com",
+      "title": "ルミナリエ・バンコク（Luminarie Bangkok）",
+      "description": "バンコク中心部がイルミネーションで彩られるクリスマスシーズンのイベント。サイアムスクエアやセントラルワールド周辺で光の装飾を楽しめます。子どもも喜ぶ華やかな景観が特徴です。",
+      "date": "12月上旬〜12月31日",
+      "place": "サイアムスクエア・セントラルワールド周辺（Bangkok）",
+      "link": "https://www.tatnews.org/",
       "free": true
     },
     {
-      "title": "ルンピニ公園での朝のアクティビティ",
-      "description": "バンコク市内の広大な公園。12月は涼しく朝の散策に最適。子ども向け遊具、湖でのボート乗車、野生トカゲ観察。地元家族と交流できます。",
-      "date": "12月通年（毎朝）",
-      "place": "ルンピニ公園（Lumpini Park）、BTSシーロム駅",
-      "link": "https://www.lumpinipark.info",
-      "free": true
+      "title": "ジム・トンプソン・ハウスのクリスマス特別展示",
+      "description": "シルク王の邸宅ジム・トンプソン・ハウスがクリスマスシーズンに特別装飾される期間。タイ文化と西洋文化が融合した空間で、子ども向けのガイドツアーも用意されています。",
+      "date": "12月上旬〜12月25日",
+      "place": "6 Soi Kasemsan 2, Rama I Rd, Wangmai, Pathum Wan",
+      "link": "https://www.jimthompsonhouse.com/",
+      "free": false
     },
     {
-      "title": "サイアム・ソマック（子ども向け博物館）の季節展示",
-      "description": "知育施設でクリスマス・年末年始テーマの特別展示やワークショップが開催。科学実験、ハンズオン体験で子どもの探究心を刺激します。",
-      "date": "12月上旬〜中旬",
-      "place": "Siam Soma（キングモンクット工科大学内）、BTS沿線北部",
-      "link": "",
+      "title": "サファリワールド・クリスマスナイト",
+      "description": "バンコク郊外の動物園でクリスマス期間限定のナイトサファリイベント。ドライブスルー形式で野生動物を観察でき、イルミネーション装飾も施されます。家族向けの人気アクティビティです。",
+      "date": "12月中旬〜12月31日",
+      "place": "99 Moo 7, Ramindra Rd, Sai Noi, Nonthaburi",
+      "link": "https://www.safariworld.com/",
       "free": false
+    },
+    {
+      "title": "サイアム・パラゴン水族館のクリスマス特別プログラム",
+      "description": "タイ最大級の水族館がクリスマスシーズンに特別装飾と子ども向けプログラムを実施。サンゴ礁体験やフィーディングタイムの時間拡大など、家族向けイベントが充実しています。",
+      "date": "12月上旬〜12月25日",
+      "place": "Siam Square, Rama I Rd, Wangmai, Pathum Wan, Bangkok",
+      "link": "https://www.siamaquarium.com/",
+      "free": false
+    },
+    {
+      "title": "ルンピニー公園でのアウトドアアクティビティ",
+      "description": "バンコク市内の広大な公園。12月は涼しく屋外活動に最適。ジョギング、サイクリング、ピクニックが楽しめます。朝方はローカルの運動風景も見られ、子どもの遊び場としても安全です。",
+      "date": "12月全期間",
+      "place": "Rama IV Rd, Lumphini, Pathum Wan, Bangkok",
+      "link": "https://www.bangkoktourist.com/",
+      "free": true
     }
   ],
   "source": "Claude AI 生成",
   "sourceUrl": "",
-  "updatedAt": "2026-12-17T03:39:19.216Z"
+  "updatedAt": "2026-12-24T03:50:06.464Z"
 }
