@@ -1,47 +1,47 @@
 {
   "items": [
     {
-      "title": "香港ウィンターフェスティバル（Hong Kong Winter Festival）",
-      "description": "ビクトリアパークで開催される冬の祭典。クリスマスデコレーション、子ども向けアクティビティ、ライトアップが楽しめます。家族連れに人気のイベントです。",
+      "title": "香港ウィンターフェスティバル",
+      "description": "12月の香港を彩るクリスマスイルミネーション。ビクトリア・ハーバー周辺がライトアップされ、クリスマスマーケットやキャロルコンサートなど家族向けイベントが多数開催されます。",
       "date": "12月上旬〜下旬",
-      "place": "ビクトリアパーク（Victoria Park）、銅鑼灣",
+      "place": "ビクトリア・ハーバー周辺、セントラル地区",
       "link": "https://www.discoverhongkong.com/",
       "free": true
     },
     {
-      "title": "スターフェリー クリスマス乗船体験",
-      "description": "クリスマスデコレーションされたスターフェリーで海上クルーズ。ビクトリアハーバーの景色を楽しみながら、子どもも大人も思い出に残る体験ができます。",
-      "date": "12月全期間",
-      "place": "スターフェリー乗り場、セントラル〜尖沙咀",
+      "title": "スターフェリーでのクルージング",
+      "description": "香港の象徴的な交通手段であるスターフェリーでの移動そのものが観光体験。ビクトリア・ハーバーの絶景を楽しめ、乳幼児から小学生まで家族全員で楽しめるアクティビティです。",
+      "date": "12月通年（年中運行）",
+      "place": "セントラル〜尖沙咀フェリーターミナル",
       "link": "https://www.starferry.com.hk/",
       "free": false
     },
     {
-      "title": "香港植物園 冬の散策＆スイレンの季節",
-      "description": "広大な庭園で季節の花々を鑑賞。冬場でも緑豊かで、子どもは自然の中を安全に散策できます。無料で楽しめるファミリースポットです。",
-      "date": "12月全期間",
-      "place": "香港植物園（Hong Kong Botanical Garden）、セントラル",
-      "link": "https://www.lcsd.gov.hk/en/parks/hkbg/",
+      "title": "香港公園での屋外散策",
+      "description": "広大な香港公園では12月の爽やかな気候で家族向け散策に最適。子ども遊具エリアや庭園が無料で楽しめ、季節の花々も鑑賞できます。",
+      "date": "12月通年",
+      "place": "Central, Hong Kong Park",
+      "link": "https://www.lcsd.gov.hk/en/parks/",
       "free": true
     },
     {
-      "title": "スターハウス クリスマスマーケット＆工作教室",
-      "description": "子ども向けクリスマス工作ワークショップやインタラクティブな展示。家族で楽しめる施設で、クリスマスシーズンの特別プログラムが充実しています。",
-      "date": "12月中旬〜下旬",
-      "place": "スターハウス（The Star House）、尖沙咀",
-      "link": "https://www.thestarhouse.com.hk/",
+      "title": "香港科学館の特別展示",
+      "description": "冬休み時期に子ども向けの特別プログラムやワークショップを開催。対話型の科学展示が充実しており、幼児から小学生まで楽しめます。",
+      "date": "12月中旬〜1月上旬",
+      "place": "尖沙咀 Science Museum Road, Kowloon",
+      "link": "https://www.lcsd.gov.hk/en/sciencemuseum/",
       "free": false
     },
     {
-      "title": "スタンレービーチ 屋外遊び＆クリスマスイベント",
-      "description": "香港南部の美しいビーチ。12月は水温も穏やか。クリスマスデコレーション施設があり、子どもが遊べるアクティビティエリアとして最適です。",
-      "date": "12月全期間",
-      "place": "スタンレービーチ（Stanley Beach）、スタンレー",
-      "link": "https://www.discoverhongkong.com/",
-      "free": true
+      "title": "香港ディズニーランドのクリスマスデコレーション",
+      "description": "12月の香港ディズニーランドはクリスマス仕様の装飾とスペシャルイベントで満開。乳幼児向けアトラクションも充実し、家族全員で楽しめます。",
+      "date": "12月上旬〜下旬",
+      "place": "Lantau Island, Hong Kong Disneyland",
+      "link": "https://www.hongkongdisneyland.com/",
+      "free": false
     }
   ],
   "source": "Claude AI 生成",
   "sourceUrl": "",
-  "updatedAt": "2026-12-24T03:50:52.991Z"
+  "updatedAt": "2026-12-28T03:35:04.126Z"
 }

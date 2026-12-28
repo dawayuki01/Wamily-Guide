@@ -1,47 +1,47 @@
 {
   "items": [
     {
-      "title": "クリスマスマーケット（ガムラスタン）",
-      "description": "ストックホルムの旧市街で開催される伝統的なクリスマスマーケット。クリスマスデコレーション、手工芸品、お菓子、ホットチョコレートが楽しめます。子どもも大人も楽しめる雰囲気です。",
-      "date": "12月上旬〜下旬",
-      "place": "Gamla Stan（旧市街）、Stortorget広場",
-      "link": "https://www.stockholm.se/",
+      "title": "クリスマスマーケット at ガムラスタン（旧市街）",
+      "description": "ストックホルムの旧市街で開催される伝統的なクリスマスマーケット。クリスマスデコレーション、手作り工芸品、スウェーデン伝統お菓子などが楽しめます。子ども向けのアクティビティも多数。",
+      "date": "12月上旬〜12月下旬",
+      "place": "Gamla Stan（ガムラスタン）, 旧市街, ストックホルム",
+      "link": "https://www.stockholmtown.com",
       "free": true
     },
     {
       "title": "スカンセン野外博物館のクリスマス",
-      "description": "スウェーデン民族の伝統的なクリスマス装飾、クリスマスマーケット、動物との触れ合いが体験できます。クリスマスキャンディーの手作り体験なども開催されることがあります。",
-      "date": "12月上旬〜12月24日",
-      "place": "Skansen, Djurgårdsvägen 49-51, Stockholm",
-      "link": "https://www.skansen.se/",
+      "description": "北欧最大級の野外博物館でスウェーデン伝統のクリスマス気分を満喫。19世紀の建物、動物園、クリスマスデコレーション、伝統的なお祝いが体験できます。子どもも大人も楽しめます。",
+      "date": "12月上旬〜12月下旬",
+      "place": "Skansen, Djurgårdsvägen 49-51, 115 21 Stockholm",
+      "link": "https://www.skansen.se",
       "free": false
     },
     {
-      "title": "冬のアイススケートと屋外散歩",
-      "description": "ストックホルムの各所で屋外アイスリンクがオープン。子どもから大人まで楽しめます。特にノルマルム広場（Norrmalm）のリンクが人気。冬景色の中でのアクティビティです。",
-      "date": "12月中旬〜1月上旬",
-      "place": "Norrmalm広場ほか市内各所",
-      "link": "https://www.stockholm.se/",
+      "title": "スウェーデン王立劇場のクリスマス演劇・バレエ",
+      "description": "ストックホルムの一流劇場で開催されるクリスマス時期の特別公演。くるみ割り人形など子ども向けの演劇やバレエが上演され、家族で楽しめます。",
+      "date": "12月中旬〜12月下旬",
+      "place": "Kungliga Operan（王立劇場）, Gustav Adolfs torg, Stockholm",
+      "link": "https://www.operan.se",
       "free": false
     },
     {
-      "title": "スウェーデン王立劇場（Drottningholm）のクリスマス公演",
-      "description": "子ども向けのクリスマスバレエやコンサートが上演されます。王宮の劇場という特別な雰囲気で、家族向けのプログラムが充実しています。",
+      "title": "デューガーデン島でのアイススケート",
+      "description": "ストックホルムの美しい島デューガーデンにある屋外アイススケートリンク。冬の季節ならではの屋外アクティビティ。初心者向けスケート教室も開催。家族みんなで楽しめます。",
+      "date": "12月中旬〜1月下旬",
+      "place": "Djurgården, Stockholm",
+      "link": "https://www.djurgarden.se",
+      "free": false
+    },
+    {
+      "title": "ストックホルム市立博物館のクリスマス特別展示",
+      "description": "博物館でストックホルムのクリスマス文化と歴史を学ぶ特別展示。子ども向けのワークショップや体験コーナーも用意されており、文化と季節を学べます。",
       "date": "12月上旬〜下旬",
-      "place": "Drottningholm Palace Theatre, Drottningholm, Stockholm",
-      "link": "https://www.drottningholmsteatern.se/",
-      "free": false
-    },
-    {
-      "title": "ストックホルム市立博物館のクリスマス企画展示",
-      "description": "子ども向けのクリスマス関連の特別展示やワークショップが開催されます。スウェーデンのクリスマス文化を学べる学習プログラムも用意されることがあります。",
-      "date": "12月初旬〜下旬",
-      "place": "Stockholm City Museum, Ryssgården, Storkyrkobrinnken 19",
-      "link": "https://www.stadsmuseum.stockholm.se/",
-      "free": false
+      "place": "Stockholms Stadsmuseum, Ryssgården, Slottsbacken 6, Stockholm",
+      "link": "https://www.stadsmuseum.stockholm.se",
+      "free": true
     }
   ],
   "source": "Claude AI 生成",
   "sourceUrl": "",
-  "updatedAt": "2026-12-24T03:49:47.386Z"
+  "updatedAt": "2026-12-28T03:33:59.513Z"
 }

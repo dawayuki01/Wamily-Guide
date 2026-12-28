@@ -1,47 +1,47 @@
 {
   "items": [
     {
-      "title": "ルミナリエ・バンコク（Luminarie Bangkok）",
-      "description": "バンコク中心部がイルミネーションで彩られるクリスマスシーズンのイベント。サイアムスクエアやセントラルワールド周辺で光の装飾を楽しめます。子どもも喜ぶ華やかな景観が特徴です。",
-      "date": "12月上旬〜12月31日",
-      "place": "サイアムスクエア・セントラルワールド周辺（Bangkok）",
-      "link": "https://www.tatnews.org/",
+      "title": "サイアム・パラゴン クリスマス・イルミネーション",
+      "description": "バンコク最大級のショッピングモールが豪華なクリスマス装飾とイルミネーションで彩られます。家族向けイベント、ワークショップ、サンタとの撮影会も開催。",
+      "date": "12月上旬〜下旬",
+      "place": "Siam Paragon、999 Rama 1 Road, Pathum Wan, Bangkok",
+      "link": "https://www.siamparagon.com/",
       "free": true
     },
     {
-      "title": "ジム・トンプソン・ハウスのクリスマス特別展示",
-      "description": "シルク王の邸宅ジム・トンプソン・ハウスがクリスマスシーズンに特別装飾される期間。タイ文化と西洋文化が融合した空間で、子ども向けのガイドツアーも用意されています。",
-      "date": "12月上旬〜12月25日",
-      "place": "6 Soi Kasemsan 2, Rama I Rd, Wangmai, Pathum Wan",
-      "link": "https://www.jimthompsonhouse.com/",
-      "free": false
+      "title": "ルンピニ公園（Lumphini Park）でのアウトドア・アクティビティ",
+      "description": "バンコク市内の広大な緑地公園。12月の涼しい気候は子どもとの散策に最適。自転車レンタル、公園内のプレイエリア、池での野鳥観察が楽しめます。",
+      "date": "12月全月（特に早朝）",
+      "place": "Lumphini Park、Rama IV Road, Pathum Wan, Bangkok",
+      "link": "https://www.bangkok.go.th/",
+      "free": true
     },
     {
-      "title": "サファリワールド・クリスマスナイト",
-      "description": "バンコク郊外の動物園でクリスマス期間限定のナイトサファリイベント。ドライブスルー形式で野生動物を観察でき、イルミネーション装飾も施されます。家族向けの人気アクティビティです。",
-      "date": "12月中旬〜12月31日",
-      "place": "99 Moo 7, Ramindra Rd, Sai Noi, Nonthaburi",
+      "title": "サファリワールド（Safari World）ドライブスルーサファリ",
+      "description": "バンコク郊外の野生動物園。車で野生動物を観察できる迫力体験。12月の気候が最適。子ども向けの餌やりプログラムも有り。",
+      "date": "12月全月（営業時間確認推奨）",
+      "place": "Safari World、99 Ramindra Road, Amphoe Don Muang, Bangkok",
       "link": "https://www.safariworld.com/",
       "free": false
     },
     {
-      "title": "サイアム・パラゴン水族館のクリスマス特別プログラム",
-      "description": "タイ最大級の水族館がクリスマスシーズンに特別装飾と子ども向けプログラムを実施。サンゴ礁体験やフィーディングタイムの時間拡大など、家族向けイベントが充実しています。",
-      "date": "12月上旬〜12月25日",
-      "place": "Siam Square, Rama I Rd, Wangmai, Pathum Wan, Bangkok",
-      "link": "https://www.siamaquarium.com/",
+      "title": "ジム・トンプソンの家（Jim Thompson House）子ども向けツアー",
+      "description": "タイ文化を学べる歴史的邸宅。子どもに分かりやすいガイドツアーや家族向けプログラムで、タイの伝統建築と文化を体験。",
+      "date": "12月全月（火曜定休）",
+      "place": "Jim Thompson House、6 Soi Kasemsan 2, Rama 1 Road, Bangkok",
+      "link": "https://www.jimthompsonhouse.com/",
       "free": false
     },
     {
-      "title": "ルンピニー公園でのアウトドアアクティビティ",
-      "description": "バンコク市内の広大な公園。12月は涼しく屋外活動に最適。ジョギング、サイクリング、ピクニックが楽しめます。朝方はローカルの運動風景も見られ、子どもの遊び場としても安全です。",
-      "date": "12月全期間",
-      "place": "Rama IV Rd, Lumphini, Pathum Wan, Bangkok",
-      "link": "https://www.bangkoktourist.com/",
+      "title": "チャトゥチャック・ウイークエンド・マーケット（JJ Market）",
+      "description": "世界最大級のマーケット。12月のクリスマスシーズンには季節商品や装飾品が豊富。家族連れ向けのグルメコーナーやキッズエリアも充実。",
+      "date": "12月の土日（土曜日・日曜日）",
+      "place": "Chatuchak Weekend Market、Kamphaeng Phet 2 Road, Bangkok",
+      "link": "https://www.chatuchakmarket.com/",
       "free": true
     }
   ],
   "source": "Claude AI 生成",
   "sourceUrl": "",
-  "updatedAt": "2026-12-24T03:50:06.464Z"
+  "updatedAt": "2026-12-28T03:34:18.096Z"
 }
