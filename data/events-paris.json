@@ -2,46 +2,46 @@
   "items": [
     {
       "title": "シャンゼリゼ通りのクリスマスイルミネーション",
-      "description": "パリを代表する通りが華やかなイルミネーションで彩られます。家族で散策しながら、ショーウィンドウや装飾を楽しめる、パリのクリスマスを象徴する光景です。",
+      "description": "パリを代表する通りが華やかなクリスマス装飾で彩られます。街全体がお祭りムードに包まれ、子どもたちも楽しめる壮観な光の景観を堪能できます。",
       "date": "12月上旬〜1月初旬",
-      "place": "シャンゼリゼ通り（Avenue des Champs-Élysées）、8区",
-      "link": "https://www.paris.fr",
+      "place": "シャンゼリゼ通り（Avenue des Champs-Élysées）、パリ8区",
+      "link": "https://www.paris-tourisme.com",
       "free": true
     },
     {
-      "title": "ルーヴル美術館のクリスマス特別展示＆ファミリープログラム",
-      "description": "クリスマス期間中、子ども向けのガイドツアーやワークショップが開催されます。名作を学びながら、家族で美術館を楽しむ特別な機会です。",
+      "title": "ノートルダム大聖堂前クリスマスマーケット",
+      "description": "クリスマスツリーや伝統工芸品、子ども向けおもちゃが並ぶマーケット。ホットチョコレートなどのクリスマス飲食も楽しめ、家族連れに人気です。",
+      "date": "12月上旬〜12月下旬",
+      "place": "ノートルダム大聖堂前広場（Île de la Cité）、パリ4区",
+      "link": "https://www.paris-tourisme.com",
+      "free": true
+    },
+    {
+      "title": "シテ科学産業博物館の冬季特別展示",
+      "description": "子ども向けの対話型展示やワークショップが充実。12月は冬休み向けの特別プログラムを用意しており、乳幼児から小学生まで楽しめます。",
+      "date": "12月上旬〜下旬",
+      "place": "シテ科学産業博物館（Cité des Sciences et de l'Industrie）、パリ19区",
+      "link": "https://www.cite-sciences.fr",
+      "free": false
+    },
+    {
+      "title": "ルクセンブルク公園の冬のアクティビティ",
+      "description": "パリ最大級の公園で、クリスマスポニー乗馬や子ども向けの屋外遊び施設が開かれます。冬の澄んだ空気の中での家族散歩にも最適です。",
       "date": "12月中旬〜1月初旬",
-      "place": "ルーヴル美術館（Musée du Louvre）、1区 Rue de Rivoli",
-      "link": "https://www.louvre.fr",
+      "place": "ルクセンブルク公園（Jardin du Luxembourg）、パリ6区",
+      "link": "https://www.paris-tourisme.com",
       "free": false
     },
     {
-      "title": "シャルル・ド・ゴール公園のクリスマスマーケット",
-      "description": "子ども向けのアトラクション、メリーゴーラウンド、手工芸品の屋台が並ぶ季節限定マーケット。温かい飲食も充実し、家族連れに人気です。",
-      "date": "12月初旬〜下旬",
-      "place": "シャルル・ド・ゴール公園（Parc Charles de Gaulle）、オーステルリッツ周辺",
-      "link": "",
-      "free": true
-    },
-    {
-      "title": "チュイルリー庭園のアイススケートリンク＆観覧車",
-      "description": "パリの冬を代表する屋外アクティビティ。アイススケートと観覧車から、イルミネーション輝く庭園とエッフェル塔を眺められます。子どもサイズのスケート靴も豊富です。",
-      "date": "12月初旬〜1月中旬",
-      "place": "チュイルリー庭園（Jardin des Tuileries）、1区",
-      "link": "https://www.paris.fr/pages/les-patinoires-de-paris-5076",
-      "free": false
-    },
-    {
-      "title": "パリ自然史博物館のクリスマス特別展示",
-      "description": "恐竜やミイラなどの常設展示に加え、クリスマス期間限定の子ども向け体験コーナーやワークショップが開催されます。科学への興味を引き出す楽しい学習の場です。",
-      "date": "12月初旬〜1月中旬",
-      "place": "パリ自然史博物館（Muséum National d'Histoire Naturelle）、5区 Rue Buffon",
-      "link": "https://www.mnhn.fr",
+      "title": "オルセー美術館の子ども向けクリスマスワークショップ",
+      "description": "12月の冬休み期間中、美術館が子ども向けアート教室やクリスマス企画を開催。名作に触れながら創造性を養えます。",
+      "date": "12月下旬（冬休み期間）",
+      "place": "オルセー美術館（Musée d'Orsay）、パリ7区",
+      "link": "https://www.musee-orsay.fr",
       "free": false
     }
   ],
   "source": "Claude AI 生成",
   "sourceUrl": "",
-  "updatedAt": "2026-12-28T03:33:49.954Z"
+  "updatedAt": "2026-12-31T03:58:54.402Z"
 }

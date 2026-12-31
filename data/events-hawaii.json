@@ -1,47 +1,47 @@
 {
   "items": [
     {
-      "title": "ホノルル・シティ・ライツ",
-      "description": "ダウンタウン・ホノルルが100万個以上のイルミネーションで彩られるクリスマスイベント。パレード、音楽、無料のアクティビティが楽しめます。家族向けで子どもも大喜びです。",
-      "date": "12月上旬〜12月31日",
-      "place": "ダウンタウン・ホノルル、ファイナンシャル・プラザ周辺",
-      "link": "https://www.honolulucitylights.org",
+      "title": "ホノルル・シティ・ライツ（Honolulu City Lights）",
+      "description": "ダウンタウンホノルルがイルミネーションで彩られるクリスマスイベント。パレードやコンサート、サンタとの写真撮影も。家族向けの人気スポット。",
+      "date": "12月上旬～下旬",
+      "place": "ダウンタウン・ホノルル（Honolulu Downtown）、ハワイ州立美術館前広場周辺",
+      "link": "https://www.honolulubiz.com/",
       "free": true
     },
     {
-      "title": "ハワイ・マーケットプレイス クリスマスイベント",
-      "description": "ホノルル中心部のショッピングモールで開催されるクリスマスマーケット。サンタ撮影、工作ワークショップ、地元グルメなど子ども向けプログラムが充実しています。",
-      "date": "12月初旬〜12月25日頃",
-      "place": "ハワイ・マーケットプレイス、600 N Kalakaua Ave, Honolulu",
-      "link": "https://www.hawaiimarketplace.com",
-      "free": true
-    },
-    {
-      "title": "マノア滝トレッキング",
-      "description": "雨の多い12月は滝の水量が豊富。片道30分のハイキングで熱帯雨林と滝が楽しめます。乳幼児は抱っこひもで対応可。ハワイの自然を身近に感じられる屋外アクティビティです。",
-      "date": "12月通年（午前中がおすすめ）",
-      "place": "マノア滝トレイル、3860 Manoa Rd, Honolulu",
-      "link": "https://www.nps.gov/hale",
-      "free": true
-    },
-    {
-      "title": "ホノルル・ズー クリスマス・スペシャル",
-      "description": "ホノルル動物園の季節限定プログラム。サンタとの撮影、クリスマスデコレーション、子ども向けワークショップが開催されます。全年代の子どもに人気です。",
-      "date": "12月上旬〜12月25日頃",
-      "place": "ホノルル・ズー、151 Kapahulu Ave, Honolulu",
-      "link": "https://www.honoluluzoo.org",
+      "title": "ハワイアン・モンク・シール・シーズン",
+      "description": "冬季に浅瀬で出産・授乳するハワイアンモンクシールを観察。ビーチでの自然観察教室やガイドツアーが充実。子どもの学習に最適。",
+      "date": "12月中旬～3月",
+      "place": "オアフ島各ビーチ（リマ・ビーチ、ヘイモア・ビーチなど）",
+      "link": "",
       "free": false
     },
     {
-      "title": "カイイ・ビーチ・パーク でのウミガメ観察",
-      "description": "12月のハワイはウミガメが浅瀬に集まる季節。ラニカイ地区のビーチでシュノーケリングなしでもウミガメが観察できます。家族で安全に楽しめる屋外アクティビティです。",
-      "date": "12月通年（午前中がおすすめ）",
-      "place": "カイイ・ビーチ・パーク、Lanikai, Kailua",
-      "link": "",
+      "title": "KCC ファーマーズ・マーケット（KCC Farmers Market）",
+      "description": "毎週土曜の朝開催される大規模ファーマーズマーケット。新鮮なトロピカルフルーツ、ローカルフード。12月は旬の果物が豊富。家族で楽しめる。",
+      "date": "12月毎週土曜（通年）",
+      "place": "カピオラニ・コミュニティ・カレッジ駐車場（2211 Dole St, Honolulu, HI 96822）",
+      "link": "https://www.kkccfarmersmarket.com/",
       "free": true
+    },
+    {
+      "title": "オアフ島ホエール・ウォッチング・シーズン",
+      "description": "12月～4月、ザトウクジラが海岸付近に現れる季節。ボートツアーやビーチからの観察。子どもが大自然を感じる貴重な体験。",
+      "date": "12月中旬～3月",
+      "place": "オアフ島西岸・南岸（ワイアナエ、マカハビーチなど）",
+      "link": "https://www.gohawaii.com/islands/oahu",
+      "free": false
+    },
+    {
+      "title": "ホノルル・ズー「ホリデー・ライティング」スペシャルプログラム",
+      "description": "12月のホノルルズーでクリスマステーマのデコレーション。夜間営業でライトアップされた園内を家族で散策。動物たちとの特別な時間。",
+      "date": "12月下旬",
+      "place": "ホノルル・ズー（151 Kapahulu Ave, Honolulu, HI 96815）",
+      "link": "https://www.honoluluzoo.org/",
+      "free": false
     }
   ],
   "source": "Claude AI 生成",
   "sourceUrl": "",
-  "updatedAt": "2026-12-28T03:34:46.811Z"
+  "updatedAt": "2026-12-31T03:59:51.646Z"
 }

@@ -1,47 +1,47 @@
 {
   "items": [
     {
-      "title": "マニラクリスマスイルミネーション・パレード",
-      "description": "マニラの主要商業施設でクリスマスデコレーションが施され、パレードやイベントが開催されます。家族連れで楽しめるクリスマスの雰囲気を体験できます。",
+      "title": "クリスマス・フェスティバル（Malls of Manila Christmas Events）",
+      "description": "マニラ中心部のショッピングモール（SM Mall of Asia、SM Malls）で開催される大規模クリスマスイベント。イルミネーション、キャロル演奏、サンタとの撮影会など家族向けプログラムが充実。",
       "date": "12月上旬〜12月25日",
-      "place": "SM City Manila、Robinsons Place Manila、Ayala Malls等市内商業施設",
-      "link": "https://www.tourism.gov.ph/",
+      "place": "SM Mall of Asia, Mall of Manila他、マニラ市内各大型モール",
+      "link": "https://www.smmalls.com",
       "free": true
     },
     {
-      "title": "フィリピン大学植物園のクリスマス庭園散策",
-      "description": "フィリピン大学のキャンパス内植物園がクリスマスシーズン限定でデコレーションされます。広大な庭園で季節の花々とクリスマス装飾を楽しむ屋外アクティビティです。",
-      "date": "12月中旬〜12月25日",
-      "place": "University of the Philippines Diliman, Quezon City",
-      "link": "https://www.upd.edu.ph/",
-      "free": true
-    },
-    {
-      "title": "ナショナルミュージアム・クリスマスキッズワークショップ",
-      "description": "フィリピンのナショナルミュージアムで、子ども向けのクリスマス特別ワークショップやアート体験が開催されます。文化と季節行事を組み合わせた学習プログラムです。",
-      "date": "12月中旬〜下旬（日程要確認）",
-      "place": "National Museum of the Philippines, Padre Burgos Ave, Manila",
-      "link": "https://www.nationalmuseum.gov.ph/",
-      "free": false
-    },
-    {
-      "title": "マニラ湾クリスマスライトアップ散歩",
-      "description": "マニラ湾沿いがクリスマスライトアップされ、イルミネーションを眺めながら散歩できます。海風を感じながら家族で季節感を味わえる屋外アクティビティです。",
-      "date": "12月初旬〜12月25日",
-      "place": "Manila Bay, Roxas Boulevard and waterfront areas",
+      "title": "アヤラ・モール・クリスマス・マーケット",
+      "description": "マニラのアヤラ・モール内で開催されるクリスマスマーケット。フィリピンの手工芸品、子ども向けクラフト体験、ローカルフード屋台が立ち並び、文化的な買い物と食事が楽しめます。",
+      "date": "12月中旬〜12月24日",
+      "place": "Ayala Malls Manila Bay, Paranaque City",
       "link": "",
       "free": true
     },
     {
-      "title": "ファンタスティクス・キッズランド・クリスマスプログラム",
-      "description": "マニラ近郊の大型遊園地で、クリスマス限定の子ども向けアトラクションやイベントが実施されます。乳幼児から小学生まで楽しめる家族向けエンターテインメント施設です。",
-      "date": "12月初旬〜12月25日",
-      "place": "Fantastic Fun, Taguig City（マニラ近郊）",
-      "link": "https://www.fantasticfun.com.ph/",
+      "title": "Zoobic Safari＆フィリピン・ナショナル・ズー訪問",
+      "description": "マニラから日帰りで行けるスービック湾の野生動物園。象乗り体験、動物エサやり、トラムツアーなど、家族向けの屋外アクティビティが豊富で、乳幼児から小学生まで楽しめます。",
+      "date": "12月通年（屋外のため日中の訪問推奨）",
+      "place": "Zoobic Safari, Subic Bay, Zambales（マニラから約3時間）",
+      "link": "https://www.zoobicsafari.com.ph",
       "free": false
+    },
+    {
+      "title": "フィリピン・ナショナル・ズー特別クリスマスプログラム",
+      "description": "マニラ市内のフィリピン・ナショナル・ズーで開催されるクリスマスシーズン限定イベント。動物との触れ合い体験、教育的なワークショップが家族向けに企画されます。",
+      "date": "12月上旬〜12月25日",
+      "place": "Philippine National Zoo, Quezon City",
+      "link": "https://pnz.gov.ph",
+      "free": false
+    },
+    {
+      "title": "リサール・パークのクリスマス・ライト・ディスプレイ",
+      "description": "マニラの都市公園リサール・パークで開催されるクリスマスイルミネーション展示。家族連れで散策可能な無料スポット。公園内での屋外ピクニックやライトアップ鑑賞が楽しめます。",
+      "date": "12月中旬〜12月31日",
+      "place": "Rizal Park, Manila City（Luneta Park）",
+      "link": "https://www.tourism.gov.ph",
+      "free": true
     }
   ],
   "source": "Claude AI 生成",
   "sourceUrl": "",
-  "updatedAt": "2026-12-28T03:34:26.937Z"
+  "updatedAt": "2026-12-31T03:59:31.905Z"
 }

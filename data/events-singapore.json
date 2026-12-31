@@ -1,47 +1,47 @@
 {
   "items": [
     {
-      "title": "クリスマス・ライト・アップ（オーチャード地区）",
-      "description": "シンガポール最大のクリスマスデコレーション。オーチャード・ロードが光のアート作品で彩られ、イルミネーション、ショー、子ども向けアクティビティが楽しめます。",
-      "date": "12月上旬〜下旬",
-      "place": "オーチャード・ロード（Orchard Road）、シンガポール中心部",
+      "title": "クリスマス・ライトアップ（オーチャード・ロード）",
+      "description": "シンガポール最大級のショッピング地区が華やかなクリスマスイルミネーションで彩られます。家族で散策し、期間限定のクリスマスマーケットやデコレーション撮影を楽しめます。",
+      "date": "12月上旬〜1月上旬",
+      "place": "Orchard Road, Singapore 238801",
       "link": "https://www.stb.gov.sg/",
       "free": true
     },
     {
-      "title": "ガーデンズ・バイ・ザ・ベイ クリスマス・イベント",
-      "description": "世界的な植物園でのクリスマス特別展示。光のインスタレーション、家族向けワークショップ、子どもの遊び場が用意され、12月の夜間ライトアップが美しい施設です。",
-      "date": "12月中旬〜下旬",
-      "place": "Gardens by the Bay, 18 Marina Gardens Drive, Singapore 018953",
+      "title": "ガーデンズ・バイ・ザ・ベイ クリスマス スペシャルイベント",
+      "description": "世界的に有名なスーパーツリーがクリスマスデコレーション。子ども向けアクティビティ、フェスティバルマーケット、クリスマステーマの展示で家族全員が楽しめます。",
+      "date": "12月初旬〜下旬",
+      "place": "18 Marina Gardens Drive, Singapore 018953",
       "link": "https://www.gardensbythebay.com.sg/",
       "free": false
     },
     {
-      "title": "シンガポール動物園 サマー・サファリ・ナイト（特別プログラム）",
-      "description": "12月の涼しい時期に、夜間動物園見学プログラムを開催。夜行性動物の活動を観察でき、家族向けガイドツアーや子ども対象のアクティビティがあります。",
-      "date": "12月上旬〜中旬",
-      "place": "Singapore Zoo, 80 Mandai Lake Road, Singapore 729826",
-      "link": "https://www.mandai.sg/singapore-zoo",
-      "free": false
-    },
-    {
-      "title": "マリーナ・ベイ・ビーチ 無料ビーチ遊び・ウォータースポーツ",
-      "description": "シンガポール唯一の公開ビーチ。海での砂遊び、安全な遊泳エリア、子ども向けの水上アクティビティ体験が無料で楽しめます。12月は涼しく最適な季節です。",
-      "date": "12月通年",
-      "place": "Marina Bay Beach, Marina Bay, Singapore",
-      "link": "https://www.stb.gov.sg/",
+      "title": "シンガポール・ボタニック・ガーデン クリスマスデコレーション散策",
+      "description": "広大な庭園がクリスマスデコレーションで美しく装飾。無料で入園でき、子どもと一緒に自然の中を散策しながら季節の装飾を楽しめます。",
+      "date": "12月初旬〜下旬",
+      "place": "1 Cluny Road, Singapore 259569",
+      "link": "https://www.nparks.gov.sg/sbg",
       "free": true
     },
     {
-      "title": "キッズフェスト・シンガポール（時期変動あり）",
-      "description": "子ども向け音楽、ダンス、アート体験イベント。子ども対象のワークショップ、工作教室、エンターテインメント舞台が連日開催。12月のシーズンイベントとして実施される可能性が高いです。",
-      "date": "12月中旬〜下旬（日程要確認）",
-      "place": "Various Venues, シンガポール",
-      "link": "",
+      "title": "チャンギ・ビーチ クリスマス・カーニバル",
+      "description": "海辺でのクリスマスお祭り。子ども向けゲーム、フード屋台、ビーチアクティビティが充実。12月の気候が良い時期にビーチレジャーを満喫できます。",
+      "date": "12月中旬〜下旬",
+      "place": "Changi Beach Park, Singapore 499891",
+      "link": "https://www.nparks.gov.sg/",
+      "free": true
+    },
+    {
+      "title": "シンガポール・シーアクアリウム クリスマス・スペシャル",
+      "description": "水族館がクリスマステーマのデコレーションで彩られ、特別プログラム・クリスマスキャラクター登場。子どもが海の生き物とクリスマスを融合した体験ができます。",
+      "date": "12月初旬〜下旬",
+      "place": "8 Sentosa Gateway, Sentosa Island, Singapore 098269",
+      "link": "https://www.rwsentosa.com/en/attractions/sea-aquarium",
       "free": false
     }
   ],
   "source": "Claude AI 生成",
   "sourceUrl": "",
-  "updatedAt": "2026-12-28T03:34:08.722Z"
+  "updatedAt": "2026-12-31T03:59:12.303Z"
 }

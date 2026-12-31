@@ -1,47 +1,47 @@
 {
   "items": [
     {
-      "title": "サイアム・パラゴン クリスマス・イルミネーション",
-      "description": "バンコク最大級のショッピングモールが豪華なクリスマス装飾とイルミネーションで彩られます。家族向けイベント、ワークショップ、サンタとの撮影会も開催。",
+      "title": "バンコク・クリスマス・マーケット",
+      "description": "サイアム・パラゴン、エムポリアム、セントラルワールドなどの大型ショッピングモールでクリスマスマーケットが開催。工芸品、装飾品、食べ物が並び、家族で楽しめます。",
       "date": "12月上旬〜下旬",
-      "place": "Siam Paragon、999 Rama 1 Road, Pathum Wan, Bangkok",
-      "link": "https://www.siamparagon.com/",
+      "place": "サイアム・パラゴン、セントラルワールド周辺（バンコク中心部）",
+      "link": "https://www.bangkoktourist.com/",
       "free": true
     },
     {
-      "title": "ルンピニ公園（Lumphini Park）でのアウトドア・アクティビティ",
-      "description": "バンコク市内の広大な緑地公園。12月の涼しい気候は子どもとの散策に最適。自転車レンタル、公園内のプレイエリア、池での野鳥観察が楽しめます。",
-      "date": "12月全月（特に早朝）",
-      "place": "Lumphini Park、Rama IV Road, Pathum Wan, Bangkok",
-      "link": "https://www.bangkok.go.th/",
-      "free": true
-    },
-    {
-      "title": "サファリワールド（Safari World）ドライブスルーサファリ",
-      "description": "バンコク郊外の野生動物園。車で野生動物を観察できる迫力体験。12月の気候が最適。子ども向けの餌やりプログラムも有り。",
-      "date": "12月全月（営業時間確認推奨）",
-      "place": "Safari World、99 Ramindra Road, Amphoe Don Muang, Bangkok",
+      "title": "サファリ・ワールド（Safari World）の特別プログラム",
+      "description": "オープンエアのジープサファリで動物を観察。12月は涼しくベストシーズン。子ども向け教育プログラムやアニマルショーなど充実。",
+      "date": "12月通年",
+      "place": "Safari World, 99 Ramindra Rd., Khlong Sam Wa, Bangkok 10510",
       "link": "https://www.safariworld.com/",
       "free": false
     },
     {
-      "title": "ジム・トンプソンの家（Jim Thompson House）子ども向けツアー",
-      "description": "タイ文化を学べる歴史的邸宅。子どもに分かりやすいガイドツアーや家族向けプログラムで、タイの伝統建築と文化を体験。",
-      "date": "12月全月（火曜定休）",
-      "place": "Jim Thompson House、6 Soi Kasemsan 2, Rama 1 Road, Bangkok",
-      "link": "https://www.jimthompsonhouse.com/",
+      "title": "ルンピニー公園でのクリスマス・イルミネーション散策",
+      "description": "バンコク最大の都市公園が12月中旬からクリスマスイルミネーションで装飾されます。無料で散策でき、広場で子どもが走り回れます。",
+      "date": "12月中旬〜下旬",
+      "place": "Lumphini Park, Rama IV Rd., Pathum Wan, Bangkok 10330",
+      "link": "https://www.bangkoktourist.com/",
+      "free": true
+    },
+    {
+      "title": "サイアム・パラゴン・アクアリウムの冬イベント",
+      "description": "東南アジア最大級の水族館。12月はクリスマス特別展示やホリデーイベント開催。ダイバーショー、海の生物との触れ合いで子ども大喜び。",
+      "date": "12月上旬〜下旬",
+      "place": "Siam Paragon Aquarium, 991 Rama I Rd., Pathum Wan, Bangkok 10330",
+      "link": "https://www.siamparagonaquarium.com/",
       "free": false
     },
     {
-      "title": "チャトゥチャック・ウイークエンド・マーケット（JJ Market）",
-      "description": "世界最大級のマーケット。12月のクリスマスシーズンには季節商品や装飾品が豊富。家族連れ向けのグルメコーナーやキッズエリアも充実。",
-      "date": "12月の土日（土曜日・日曜日）",
-      "place": "Chatuchak Weekend Market、Kamphaeng Phet 2 Road, Bangkok",
-      "link": "https://www.chatuchakmarket.com/",
-      "free": true
+      "title": "ドゥシット動物園（Dusit Zoo）での屋外アクティビティ",
+      "description": "バンコク北部の家族向け動物園。12月は気候が涼しく快適。広大な敷地で象、キリン、ワニなど見学。トラム乗車、ふれあい体験も可能。",
+      "date": "12月通年",
+      "place": "Dusit Zoo, 71 Rama V Rd., Dusit, Bangkok 10300",
+      "link": "https://www.dusitzoo.org/",
+      "free": false
     }
   ],
   "source": "Claude AI 生成",
   "sourceUrl": "",
-  "updatedAt": "2026-12-28T03:34:18.096Z"
+  "updatedAt": "2026-12-31T03:59:22.016Z"
 }

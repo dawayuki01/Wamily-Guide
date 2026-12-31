@@ -1,47 +1,47 @@
 {
   "items": [
     {
-      "title": "グリフィス天文台のホリデーライトアップ",
-      "description": "グリフィス天文台周辺がクリスマスシーズンにライトアップされ、夜景とイルミネーションが楽しめます。天文台内の展示も子どもに人気で、家族で無料に楽しめます。",
-      "date": "12月上旬～下旬",
+      "title": "グリフィス天文台のホリデーライトショー",
+      "description": "12月の夜間、グリフィス天文台周辺がイルミネーションで彩られます。天文台の展示も楽しめ、家族で無料で楽しめるロサンゼルスの定番ホリデースポットです。",
+      "date": "12月上旬〜下旬",
       "place": "グリフィス天文台（Griffith Observatory）、2800 E Observatory Rd, Los Angeles, CA 90027",
       "link": "https://www.griffithobservatory.org/",
       "free": true
     },
     {
-      "title": "サンタモニカ・ピアのホリデー装飾とアミューズメント",
-      "description": "サンタモニカ・ピアがクリスマスデコレーションで彩られ、ホリデーマーケット、観覧車、ゲーム施設が楽しめます。ビーチ沿いの屋外アクティビティとして最適。",
-      "date": "12月上旬～1月初旬",
-      "place": "サンタモニカ・ピア（Santa Monica Pier）、200 Santa Monica Pier, Santa Monica, CA 90401",
-      "link": "https://www.santamonicapier.com/",
-      "free": false
-    },
-    {
-      "title": "ロサンゼルス自然史博物館のホリデープログラム",
-      "description": "特別なホリデーワークショップ、恐竜展示、動物標本など子ども向けインタラクティブプログラムが充実。家族向けのクリスマス関連イベントも開催予定。",
-      "date": "12月中旬～下旬",
-      "place": "ロサンゼルス自然史博物館（LA Natural History Museum）、900 Exposition Blvd, Los Angeles, CA 90007",
-      "link": "https://www.nhm.org/",
-      "free": false
-    },
-    {
-      "title": "ハンティントン・ライブラリーのボタニカルガーデン・ホリデーツアー",
-      "description": "広大な庭園がホリデー装飾で彩られ、クリスマスの花や飾りが見られます。屋外での散策は子どもにも楽しく、無料エリアもあります。",
-      "date": "12月上旬～下旬",
+      "title": "ハンティントン・ライブラリーのホリデー展示と庭園散策",
+      "description": "世紀ごとのホリデーデコレーション展示とイルミネーションされた美しい庭園が楽しめます。子ども向けのアクティビティも用意されており、家族で過ごすのに最適です。",
+      "date": "12月初旬〜下旬",
       "place": "ハンティントン・ライブラリー（The Huntington Library）、1151 Oxford Rd, San Marino, CA 91108",
       "link": "https://www.huntington.org/",
       "free": false
     },
     {
-      "title": "ロサンゼルス・ファーマーズマーケット ホリデー版",
-      "description": "グローブ内のファーマーズマーケットがホリデーシーズン仕様に。クリスマス装飾、特別な食べ物、無料の家族向けアクティビティが楽しめます。",
-      "date": "12月全体",
-      "place": "ロサンゼルス・ファーマーズマーケット（The Original Farmers Market）、6333 W 3rd St, Los Angeles, CA 90036",
-      "link": "https://www.farmersmarketla.com/",
+      "title": "ラ・オラーダでのホリデーマーケット＆屋外ショッピング",
+      "description": "屋外ショッピングモールの広場でホリデーマーケットが開催。クリスマス雑貨、工芸品、フードトラックが並び、子ども向けアクティビティも充実。ファミリーフレンドリーな雰囲気です。",
+      "date": "12月初旬〜下旬",
+      "place": "ラ・オラーダ（The Americana at Brand）、889 American Way, Glendale, CA 91210",
+      "link": "https://www.americanaatbrand.com/",
       "free": true
+    },
+    {
+      "title": "ビーチでのホリデー・サンセット散歩とアウトドア遊び",
+      "description": "12月のロサンゼルスのビーチは温暖です。サンタモニカやベニスビーチでホリデーデコレーション、波乗り、砂遊びが楽しめ、無料で家族時間を過ごせます。",
+      "date": "12月中旬〜下旬",
+      "place": "サンタモニカビーチ（Santa Monica Beach）、Santa Monica, CA 90401",
+      "link": "https://www.santamonica.com/",
+      "free": true
+    },
+    {
+      "title": "ロサンゼルス自然史博物館の冬季特別展示",
+      "description": "恐竜ホール、動物展示など、子どもたちが夢中になるコンテンツが充実。12月は特別な冬休みプログラムが開催され、ハンズオン体験ができます。",
+      "date": "12月上旬〜下旬",
+      "place": "ロサンゼルス自然史博物館（LA County Museum of Natural History）、900 Exposition Blvd, Los Angeles, CA 90007",
+      "link": "https://www.nhm.org/",
+      "free": false
     }
   ],
   "source": "Claude AI 生成",
   "sourceUrl": "",
-  "updatedAt": "2026-12-28T03:34:36.667Z"
+  "updatedAt": "2026-12-31T03:59:41.553Z"
 }
